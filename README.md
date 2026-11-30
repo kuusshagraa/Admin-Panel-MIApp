@@ -1,0 +1,104 @@
+# Mood Indigo admin panel
+
+One place to run every part of the Mood Indigo app: events, bookings, passes, community, users and live settings.
+
+```
+admin-panel/
+  backend/    Node gateway: sign-in, session cookie, forwards admin calls to the app backend
+  frontend/   React (Vite) panel UI
+```
+
+The panel has no database of its own. It drives the existing app backend (`app_backend`) through that backend's admin API, so everything you change here reaches the app immediately.
+
+## What it covers
+
+| Section | What you can do |
+|---|---|
+| Dashboard | Users, sign-ups, live seats and occupancy per event, analytics, alerts for posts/reports/content issues |
+| App Store readiness | Placeholder or empty content App Review would flag, maintenance/feature switches, manual submission checklist |
+| Events | Create, edit (incl. status, capacity, booking window, radius), delete, live stats, promote waitlist, notify students nearby |
+| Bookings & tickets | Search by event/status/QR code, check in, cancel, export CSV |
+| Waitlist | View, remove, promote the next students |
+| Places | Approve student suggestions, add/edit/delete places |
+| Map installations | Add, edit, hide/show, delete |
+| Announcements | Publish to everyone or one club, edit, delete |
+| Push notifications | Campus-wide or emergency broadcasts |
+| **Pass template** | Upload pass artwork, preview it with a sample attendee, **publish it to every pass in the app** |
+| Registrations & invites | Import festival registrations (CSV), shortlist, send verification emails, verification sync status |
+| Issued passes | See every pass as attendees see it, revoke and restore |
+| Clubs | Community clubs and task genres |
+| Moderation & reports | Approve/reject posts, handle user reports (remove post or keep it) |
+| Tasks & submissions | Create/edit tasks, review proof links and award points |
+| PR representatives | Approve or reject candidates |
+| Users | Search, view bookings/points/posts, change role, set points, delete account |
+| App settings | Maintenance mode, feature switches, booking rules, points economy |
+
+### How the pass template reaches the app
+
+1. **Pass template → Choose file**: PNG, JPEG or WebP, under 5 MB, at least 400 × 200 px (about 900 × 1400 portrait is best).
+2. The panel previews it under a sample attendee's photo, name, MI number and QR code, the layers the app draws on top.
+3. **Publish to app** uploads it to the app backend (`POST /festival-admin/passes/template`). The backend re-encodes it to WebP, stores it in Cloudinary and makes it the active template.
+4. Every pass response (`GET /users/festival-passes`) then includes `template.image_url`. Attendees see the new design the next time they open or refresh their pass. App Review's sample passes use it too.
+
+The app only shows HTTPS artwork, so the app backend needs `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY` and `CLOUDINARY_API_SECRET` in production. Without them, a development backend stores artwork in `public/uploads` instead (http only, for testing).
+
+## Running it
+
+Requires Node 20 or later.
+
+```powershell
+cd admin-panel\backend
+npm install
+copy .env.example .env   # then set APP_BACKEND_URL
+cd ..\frontend
+npm install
+```
+
+**Development** (two terminals):
+
+```powershell
+cd admin-panel\backend; $env:COOKIE_SECURE="false"; npm run dev
+```
+
+```powershell
+cd admin-panel\frontend; npm run dev
+```
+
+Open http://localhost:5174. The Vite dev server forwards `/api` to the gateway on port 4100.
+
+**Production**: build the frontend, then run only the gateway. It serves the built panel and the API from one origin.
+
+```powershell
+cd admin-panel\frontend; npm run build
+```
+
+```powershell
+cd admin-panel\backend; npm start
+```
+
+Put it behind HTTPS (nginx or a load balancer) and keep `COOKIE_SECURE=true`.
+
+### Sign-in
+
+Use the app backend's admin account (`ADMIN_USERNAME` / `ADMIN_PASSWORD` in the app backend's environment). Five wrong attempts lock sign-in temporarily.
+
+## Security
+
+- The app backend's admin token stays in the gateway's memory. The browser only gets an opaque `HttpOnly`, `SameSite=Strict` session cookie, plus a CSRF token required on every write.
+- The gateway only forwards admin endpoints on an allowlist (`backend/src/allowlist.js`). Student routes and the internal waitlist hook are refused.
+- Sessions end after 8 hours (the admin token's lifetime) or when the gateway restarts.
+- Pages are served with a strict Content Security Policy and can't be framed.
+
+## Tests
+
+```powershell
+cd admin-panel\backend; npm test
+```
+
+The gateway tests cover sign-in, the token never reaching the browser, CSRF, the allowlist, expired sessions and multipart pass-template uploads.
+
+## App backend endpoints added for the panel
+
+- `GET /festival-admin/content-audit`: placeholder/empty content report.
+- `GET /festival-admin/passes/issued`, `POST …/issued/:id/revoke`, `POST …/issued/:id/restore`: issued pass management.
+- `GET /admin/threads/reports`, `PATCH /admin/threads/reports/:id/resolve`: community reports.
