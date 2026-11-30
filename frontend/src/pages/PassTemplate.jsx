@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "../api.js";
 import { Card, Loading, Page, confirmAction, useAction, useLoad } from "../ui.jsx";
+import { PASS_TYPES } from "../passTypes.js";
 
 const MAX_BYTES = 5 * 1024 * 1024;
 const TYPES = ["image/png", "image/jpeg", "image/webp"];
@@ -8,7 +9,7 @@ const TYPES = ["image/png", "image/jpeg", "image/webp"];
 // A static 7×7 pattern standing in for the attendee's QR code.
 const QR = "1110111100100110111011010101101110010011011001011";
 
-function PassPreview({ artwork, sample = true }) {
+function PassPreview({ artwork, sample = true, kind }) {
   return (
     <div className="pass-preview" aria-label="Pass preview with sample attendee">
       {artwork && <img className="pass-art" src={artwork} alt="" />}
@@ -20,7 +21,7 @@ function PassPreview({ artwork, sample = true }) {
         <div className="pass-id">
           <div className="pass-photo" />
           <div>
-            <div style={{ fontSize: 10, opacity: 0.7, letterSpacing: ".1em" }}>ENTRY PASS · DAY 1</div>
+            <div style={{ fontSize: 10, opacity: 0.7, letterSpacing: ".1em" }}>{kind.badge} · {kind.validity.toUpperCase()}</div>
             <strong>Aarav Sharma</strong>
             <div style={{ fontSize: 10, opacity: 0.7 }}>MI-SAMPLE-0001</div>
           </div>
@@ -43,8 +44,9 @@ const readDimensions = (file) =>
     img.src = url;
   });
 
-export default function PassTemplate() {
-  const current = useLoad(() => api.get("festival-admin/passes/template"));
+export default function PassTemplate({ passType = "day" }) {
+  const kind = PASS_TYPES[passType];
+  const current = useLoad(() => api.get("festival-admin/passes/template", { type: passType }), [passType]);
   const [draft, setDraft] = useState(null); // { file, url, width, height }
   const [problem, setProblem] = useState("");
   const [drag, setDrag] = useState(false);
@@ -76,10 +78,10 @@ export default function PassTemplate() {
 
   const publish = async () => {
     if (!draft) return;
-    if (!confirmAction("Publish this design to every attendee's pass in the app?")) return;
+    if (!confirmAction(`Publish this design to every ${kind.single} in the app?`)) return;
     const form = new FormData();
     form.append("artwork", draft.file, draft.file.name);
-    const result = await run(() => api.upload("festival-admin/passes/template", form), "Pass template published to the app");
+    const result = await run(() => api.upload(`festival-admin/passes/template?type=${passType}`, form), `${kind.name} template published to the app`);
     if (result) {
       setDraft(null);
       current.reload();
@@ -92,15 +94,15 @@ export default function PassTemplate() {
 
   return (
     <Page
-      title="Pass template"
-      subtitle="The artwork behind every attendee's Mood Indigo pass in the app. Publishing here sends it to all passes; the app adds the photo, name, MI number and QR code on top."
+      title={`${kind.name}: template`}
+      subtitle={`${kind.who} This artwork appears behind every ${kind.single} in the app; publishing sends it to all of them. The app adds the photo, name, MI number and QR code on top.`}
     >
       <div className="grid-2">
         <Card title="Live in the app">
           <Loading state={current}>
             {live ? (
               <div className="pass-preview-wrap">
-                <PassPreview artwork={live.image_url} sample={false} />
+                <PassPreview artwork={live.image_url} sample={false} kind={kind} />
                 <div className="stack">
                   <span className="muted small">Version <code>{live.version?.slice(0, 8)}</code></span>
                   <a href={live.image_url} target="_blank" rel="noreferrer">Open full image</a>
@@ -111,7 +113,7 @@ export default function PassTemplate() {
                 </div>
               </div>
             ) : (
-              <div className="notice notice-info">No template published. The app shows its built-in pass design.</div>
+              <div className="notice notice-info">No {kind.single} template published yet. The app shows its built-in pass design.</div>
             )}
           </Loading>
         </Card>
@@ -131,7 +133,7 @@ export default function PassTemplate() {
           {problem && <div className="notice notice-error">{problem}</div>}
           {draft && (
             <div className="pass-preview-wrap">
-              <PassPreview artwork={draft.url} />
+              <PassPreview artwork={draft.url} kind={kind} />
               <div className="stack">
                 <span><strong>{draft.file.name}</strong></span>
                 <span className="muted small">{draft.width} × {draft.height} px · {(draft.file.size / 1024).toFixed(0)} KB</span>

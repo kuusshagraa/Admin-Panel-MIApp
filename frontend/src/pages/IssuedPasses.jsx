@@ -1,17 +1,20 @@
 import { useState } from "react";
 import { api } from "../api.js";
 import { Badge, Loading, Page, Pager, Table, Tabs, fmtDate, useAction, useLoad } from "../ui.jsx";
+import { PASS_TYPES } from "../passTypes.js";
 
-export default function IssuedPasses() {
+export default function IssuedPasses({ passType = "day" }) {
+  const kind = PASS_TYPES[passType];
+  const isStay = passType === "accommodation";
   const [filters, setFilters] = useState({ status: "", day: "", search: "", page: 1 });
-  const list = useLoad(() => api.get("festival-admin/passes/issued", filters), [filters]);
+  const list = useLoad(() => api.get("festival-admin/passes/issued", { ...filters, passType }), [filters, passType]);
   const [busy, run] = useAction();
   const data = list.data;
   const totalPages = data ? Math.ceil(data.total / data.pageSize) : 0;
   const update = (patch) => setFilters({ ...filters, ...patch, page: patch.page ?? 1 });
 
   const revoke = async (p) => {
-    const reason = window.prompt(`Revoke ${p.fullName || p.miNo}'s ${p.day} pass? The app will show "Pass unavailable". Reason (kept on record):`);
+    const reason = window.prompt(`Revoke ${p.fullName || p.miNo}'s ${isStay ? "accommodation" : p.day} pass? The app will show "Pass unavailable". Reason (kept on record):`);
     if (reason === null) return;
     await run(() => api.post(`festival-admin/passes/issued/${p._id}/revoke`, { reason }), "Pass revoked");
     list.reload();
@@ -22,7 +25,7 @@ export default function IssuedPasses() {
   };
 
   return (
-    <Page title="Issued passes" subtitle="Passes as attendees see them in the app. Revoke one to stop it being shown; the gate must still check the MI number.">
+    <Page title={`${kind.name}: issued`} subtitle={`${kind.who} These are the passes as attendees see them in the app. Revoke one to stop it being shown; the gate must still check the MI number.`}>
       <Tabs
         value={filters.status}
         onChange={(status) => update({ status })}
@@ -35,10 +38,12 @@ export default function IssuedPasses() {
       />
       <div className="filters">
         <input placeholder="MI number or name" value={filters.search} onChange={(e) => update({ search: e.target.value })} />
-        <select value={filters.day} onChange={(e) => update({ day: e.target.value })}>
-          <option value="">All days</option>
-          {data?.days?.map((d) => <option key={d}>{d}</option>)}
-        </select>
+        {!isStay && (
+          <select value={filters.day} onChange={(e) => update({ day: e.target.value })}>
+            <option value="">All days</option>
+            {data?.days?.map((d) => <option key={d}>{d}</option>)}
+          </select>
+        )}
       </div>
       <Loading state={list}>
         <Table
@@ -52,7 +57,7 @@ export default function IssuedPasses() {
               </div>
             ) },
             { label: "MI no.", render: (p) => p.miNo || p.userId?.mi_no || "—" },
-            { label: "Day", key: "day" },
+            isStay ? { label: "Hostel", render: (p) => p.hostel || "—" } : { label: "Day", key: "day" },
             { label: "Status", render: (p) => (<div><Badge value={p.status} />{p.revokeReason && <div className="muted small">{p.revokeReason}</div>}</div>) },
             { label: "Verified", render: (p) => fmtDate(p.verifiedAt) },
             { label: "", render: (p) => p.status === "revoked"

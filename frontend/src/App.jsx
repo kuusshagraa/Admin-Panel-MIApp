@@ -36,10 +36,15 @@ const NAV = [
     { to: "/announcements", label: "Announcements", element: <Announcements /> },
     { to: "/notifications", label: "Push notifications", element: <Notifications /> },
   ] },
-  { group: "Festival passes", items: [
-    { to: "/passes/template", label: "Pass template", element: <PassTemplate /> },
-    { to: "/passes/registrations", label: "Registrations & invites", element: <PassRegistrations /> },
-    { to: "/passes/issued", label: "Issued passes", element: <IssuedPasses /> },
+  { group: "Day passes", items: [
+    { to: "/passes/day/template", label: "Day pass template", element: <PassTemplate key="day" passType="day" /> },
+    { to: "/passes/day/registrations", label: "Registrations & invites", element: <PassRegistrations key="day" passType="day" /> },
+    { to: "/passes/day/issued", label: "Issued day passes", element: <IssuedPasses key="day" passType="day" /> },
+  ] },
+  { group: "Accommodation passes", items: [
+    { to: "/passes/accommodation/template", label: "Accommodation pass template", element: <PassTemplate key="stay" passType="accommodation" /> },
+    { to: "/passes/accommodation/registrations", label: "Bookings & emails", element: <PassRegistrations key="stay" passType="accommodation" /> },
+    { to: "/passes/accommodation/issued", label: "Issued accommodation passes", element: <IssuedPasses key="stay" passType="accommodation" /> },
   ] },
   { group: "Community", items: [
     { to: "/clubs", label: "Clubs", element: <Clubs /> },
@@ -111,6 +116,10 @@ export default function App() {
           {NAV.flatMap((s) => s.items).map((item) => (
             <Route key={item.to} path={item.to} element={item.element} />
           ))}
+          {/* Links from before passes were split by type. */}
+          <Route path="/passes/template" element={<Navigate to="/passes/day/template" replace />} />
+          <Route path="/passes/registrations" element={<Navigate to="/passes/day/registrations" replace />} />
+          <Route path="/passes/issued" element={<Navigate to="/passes/day/issued" replace />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

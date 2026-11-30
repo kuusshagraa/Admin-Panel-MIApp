@@ -25,10 +25,11 @@ export function parseCsv(text) {
 }
 
 // Turns CSV text with a header row into registration objects the app backend
-// accepts: mi_no, full_name, email, day, optional college.
-export function registrationsFromCsv(text) {
+// accepts. Day passes need a day column; accommodation passes don't (they
+// cover every day) but may carry a booking ID and hostel.
+export function registrationsFromCsv(text, passType = "day") {
   const rows = parseCsv(text.replace(/^﻿/, ""));
-  if (rows.length < 2) throw new Error("Add a header row and at least one student.");
+  if (rows.length < 2) throw new Error("Add a header row and at least one person.");
   const header = rows[0].map((h) => h.trim().toLowerCase().replace(/[\s-]+/g, "_"));
   const col = (...names) => header.findIndex((h) => names.includes(h));
   const idx = {
@@ -37,16 +38,19 @@ export function registrationsFromCsv(text) {
     email: col("email", "email_address"),
     day: col("day", "festival_day"),
     college: col("college", "institute"),
+    booking_id: col("booking_id", "booking_ref", "booking", "booking_reference"),
+    hostel: col("hostel", "accommodation", "room"),
   };
-  const missing = ["mi_no", "full_name", "email", "day"].filter((k) => idx[k] < 0);
+  const required = passType === "accommodation" ? ["mi_no", "full_name", "email"] : ["mi_no", "full_name", "email", "day"];
+  const missing = required.filter((k) => idx[k] < 0);
   if (missing.length) throw new Error(`Missing column(s): ${missing.join(", ")}.`);
+  const optional = passType === "accommodation" ? ["college", "booking_id", "hostel"] : ["college"];
   return rows.slice(1).map((r, n) => {
     const get = (k) => (idx[k] >= 0 ? (r[idx[k]] || "").trim() : "");
-    const student = { mi_no: get("mi_no"), full_name: get("full_name"), email: get("email"), day: get("day") };
-    if (get("college")) student.college = get("college");
-    if (!student.mi_no || !student.full_name || !student.email || !student.day) {
-      throw new Error(`Row ${n + 2} is missing a required value.`);
-    }
-    return student;
+    const person = Object.fromEntries(required.map((k) => [k, get(k)]));
+    for (const k of optional) if (get(k)) person[k] = get(k);
+    const empty = required.filter((k) => !person[k]);
+    if (empty.length) throw new Error(`Row ${n + 2} is missing ${empty.join(", ")}.`);
+    return person;
   });
 }

@@ -23,9 +23,8 @@ The panel has no database of its own. It drives the existing app backend (`app_b
 | Map installations | Add, edit, hide/show, delete |
 | Announcements | Publish to everyone or one club, edit, delete |
 | Push notifications | Campus-wide or emergency broadcasts |
-| **Pass template** | Upload pass artwork, preview it with a sample attendee, **publish it to every pass in the app** |
-| Registrations & invites | Import festival registrations (CSV), shortlist, send verification emails, verification sync status |
-| Issued passes | See every pass as attendees see it, revoke and restore |
+| **Day passes** | Day visitors: one pass per festival day. Own template, registrations CSV (with a `day` column), shortlisting, verification emails, issued passes |
+| **Accommodation passes** | Attendees who booked accommodation: one pass for all days. Own template, bookings CSV (`mi_no, full_name, email`, optional `college, booking_id, hostel`), "Email all" verification emails, issued passes |
 | Clubs | Community clubs and task genres |
 | Moderation & reports | Approve/reject posts, handle user reports (remove post or keep it) |
 | Tasks & submissions | Create/edit tasks, review proof links and award points |
@@ -33,12 +32,25 @@ The panel has no database of its own. It drives the existing app backend (`app_b
 | Users | Search, view bookings/points/posts, change role, set points, delete account |
 | App settings | Maintenance mode, feature switches, booking rules, points economy |
 
-### How the pass template reaches the app
+### Two kinds of pass
 
-1. **Pass template → Choose file**: PNG, JPEG or WebP, under 5 MB, at least 400 × 200 px (about 900 × 1400 portrait is best).
+| | Day passes | Accommodation passes |
+|---|---|---|
+| Who | Day visitors | People who booked festival accommodation |
+| Passes per person | One per day they attend | One, valid for every day |
+| CSV columns | `mi_no, full_name, email, day`, optional `college` | `mi_no, full_name, email`, optional `college, booking_id, hostel` |
+| After import | "Registered": shortlist, then email | Already shortlisted: press **Email all** |
+| Email | "You have been shortlisted for (day)… verify" | "Your accommodation is confirmed (booking ID, hostel)… verify; one pass for all days" |
+| Template | Day pass template | Accommodation pass template |
+
+Both kinds go through the same verification portal. The 30-minute sync verifies a day pass by MI number and day, and an accommodation pass by MI number alone. Someone can hold both kinds; the app shows the accommodation pass first, under its own heading.
+
+### How a pass template reaches the app
+
+1. **Day pass template** or **Accommodation pass template → Choose file**: PNG, JPEG or WebP, under 5 MB, at least 400 × 200 px (about 900 × 1400 portrait is best).
 2. The panel previews it under a sample attendee's photo, name, MI number and QR code, the layers the app draws on top.
-3. **Publish to app** uploads it to the app backend (`POST /festival-admin/passes/template`). The backend re-encodes it to WebP, stores it in Cloudinary and makes it the active template.
-4. Every pass response (`GET /users/festival-passes`) then includes `template.image_url`. Attendees see the new design the next time they open or refresh their pass. App Review's sample passes use it too.
+3. **Publish to app** uploads it to the app backend (`POST /festival-admin/passes/template?type=day|accommodation`). The backend re-encodes it to WebP, stores it in Cloudinary and makes it the active template for that kind of pass.
+4. Every pass response (`GET /users/festival-passes`) then includes `template.image_url` for its own kind. Attendees see the new design the next time they open or refresh their pass. App Review's sample passes use it too.
 
 The app only shows HTTPS artwork, so the app backend needs `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY` and `CLOUDINARY_API_SECRET` in production. Without them, a development backend stores artwork in `public/uploads` instead (http only, for testing).
 
