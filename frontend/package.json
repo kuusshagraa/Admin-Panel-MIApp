@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test:place-search": "node --test test/placeSearch.test.mjs",
+    "sync:campus-places": "node scripts/sync-campus-places.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"

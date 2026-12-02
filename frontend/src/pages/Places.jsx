@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { api } from "../api.js";
+import MapLocationFields from "../MapLocationFields.jsx";
 import { Badge, Field, Loading, Modal, Page, Table, Tabs, confirmAction, useAction, useLoad } from "../ui.jsx";
 
 const CATEGORIES = ["food", "monument", "shopping", "nature", "entertainment"];
@@ -72,8 +73,7 @@ function PlaceForm({ place, onClose, onSaved }) {
         <Field label="Name"><input value={f.name} onChange={set("name")} required /></Field>
         <Field label="Category"><select value={f.category} onChange={set("category")}>{CATEGORIES.map((c) => <option key={c}>{c}</option>)}</select></Field>
         <Field label="Description" full><textarea value={f.description} onChange={set("description")} /></Field>
-        <Field label="Latitude"><input type="number" step="any" value={f.lat} onChange={set("lat")} required /></Field>
-        <Field label="Longitude"><input type="number" step="any" value={f.lng} onChange={set("lng")} required /></Field>
+        <MapLocationFields value={f} setValue={setF} />
         <Field label="Distance label" hint='e.g. "2 km from Main Gate"'><input value={f.distance} onChange={set("distance")} /></Field>
         <Field label="Map link"><input type="url" value={f.googleMapsUrl} onChange={set("googleMapsUrl")} /></Field>
         <Field label="Image URL" full><input type="url" value={f.imageUrl} onChange={set("imageUrl")} /></Field>

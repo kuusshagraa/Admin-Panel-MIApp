@@ -10,6 +10,34 @@ admin-panel/
 
 The panel has no database of its own. It drives the existing app backend (`app_backend`) through that backend's admin API, so everything you change here reaches the app immediately.
 
+### Selecting a location from the campus map
+
+The Events, Places and Map installations create/edit forms include **Search map
+places**, an instant autocomplete with up to eight ranked suggestions. Search by
+name, short name, hostel shorthand (such as H21), or a small spelling mistake.
+Use the arrow keys and Enter, or click a suggestion, to fill its exact latitude
+and longitude. For Events,
+the venue is filled too. Other details stay as entered. Coordinates remain
+editable; choosing **Use manual coordinates** keeps their current
+values. Saving uses the same coordinates and API as before.
+
+Search runs against a prebuilt local index, caches recent queries, and makes no
+network requests while typing. Exact names rank first and hostel numbers must
+match exactly. Typing or clearing a query does not change the previously selected
+location until a suggestion is chosen. Run `npm run test:place-search` to verify
+ranking, typo handling, abbreviations and discoverability of every marked place.
+
+The dropdown uses a checked-in copy of the mobile map's campus-place catalogue,
+so the admin panel can be built and deployed independently. After updating the
+mobile map export, refresh it from `admin-panel/frontend` with:
+
+```powershell
+npm run sync:campus-places
+```
+
+This reads `app-frontend/assets/campus_map/places.json` from the sibling mobile
+checkout and validates IDs and coordinate ranges before updating the panel data.
+
 ## What it covers
 
 | Section | What you can do |

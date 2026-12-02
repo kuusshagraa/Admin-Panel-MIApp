@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { api } from "../api.js";
+import MapLocationFields from "../MapLocationFields.jsx";
 import { Badge, Field, Loading, Modal, Page, Table, confirmAction, useAction, useLoad } from "../ui.jsx";
 
 export default function Installations() {
@@ -60,8 +61,7 @@ function InstallationForm({ item, onClose, onSaved }) {
       <form className="form-grid" onSubmit={save}>
         <Field label="Name" full><input value={f.name} onChange={set("name")} required /></Field>
         <Field label="Description" full><textarea value={f.description} onChange={set("description")} /></Field>
-        <Field label="Latitude"><input type="number" step="any" value={f.lat} onChange={set("lat")} required /></Field>
-        <Field label="Longitude"><input type="number" step="any" value={f.lng} onChange={set("lng")} required /></Field>
+        <MapLocationFields value={f} setValue={setF} />
         <div className="form-actions">
           <button type="button" className="btn" onClick={onClose}>Cancel</button>
           <button className="btn btn-primary" disabled={busy}>Save</button>

@@ -1,0 +1,2842 @@
+[
+  {
+    "id": "building:0th Wing of Hostel-1",
+    "name": "0th Wing of Hostel-1",
+    "short": "",
+    "category": "residential",
+    "lng": 72.91426309487767,
+    "lat": 19.136227434703386
+  },
+  {
+    "id": "building:2B - 24 (193-220)",
+    "name": "2B - 24 (193-220)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91561671880017,
+    "lat": 19.135657336442915
+  },
+  {
+    "id": "building:2B- 22 (141 -164)",
+    "name": "2B- 22 (141 -164)",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91783475789305,
+    "lat": 19.13640312807509
+  },
+  {
+    "id": "building:2B-10 (55-60)",
+    "name": "2B-10 (55-60)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91049892541476,
+    "lat": 19.124148595014894
+  },
+  {
+    "id": "building:2B-11 (61-66)",
+    "name": "2B-11 (61-66)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91079415,
+    "lat": 19.124131900000002
+  },
+  {
+    "id": "building:2B-12 (67-72)",
+    "name": "2B-12 (67-72)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91017307455853,
+    "lat": 19.124153954465257
+  },
+  {
+    "id": "building:2B-13 (61-66)",
+    "name": "2B-13 (61-66)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90991577455853,
+    "lat": 19.124176054465256
+  },
+  {
+    "id": "building:2B-14 (79-84)",
+    "name": "2B-14 (79-84)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91311596223274,
+    "lat": 19.12438302685628
+  },
+  {
+    "id": "building:2B-15 (85-90)",
+    "name": "2B-15 (85-90)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9128336379452,
+    "lat": 19.124294664108422
+  },
+  {
+    "id": "building:2B-16 (91-96)",
+    "name": "2B-16 (91-96)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91198205,
+    "lat": 19.1242117
+  },
+  {
+    "id": "building:2B-17 (97-102)",
+    "name": "2B-17 (97-102)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91154745850334,
+    "lat": 19.124162424791116
+  },
+  {
+    "id": "building:2B-18 (103-108)",
+    "name": "2B-18 (103-108)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90945016798483,
+    "lat": 19.12446777548347
+  },
+  {
+    "id": "building:2B-2 (7-12)",
+    "name": "2B-2 (7-12)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91943602929577,
+    "lat": 19.130991166727412
+  },
+  {
+    "id": "building:2B-20 (115-134)",
+    "name": "2B-20 (115-134)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91823167596898,
+    "lat": 19.13564291349443
+  },
+  {
+    "id": "building:2B-21(135-140)",
+    "name": "2B-21(135-140)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9178899,
+    "lat": 19.13603715
+  },
+  {
+    "id": "building:2B-3 (13-18)",
+    "name": "2B-3 (13-18)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9194689,
+    "lat": 19.1306337
+  },
+  {
+    "id": "building:2B-4 (19-24)",
+    "name": "2B-4 (19-24)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91948604999999,
+    "lat": 19.1304145
+  },
+  {
+    "id": "building:2B-5 (25-30)",
+    "name": "2B-5 (25-30)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91925894926226,
+    "lat": 19.130390816192115
+  },
+  {
+    "id": "building:2B-6 (31-36)",
+    "name": "2B-6 (31-36)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91922385,
+    "lat": 19.1306068
+  },
+  {
+    "id": "building:2B-7 (37-42)",
+    "name": "2B-7 (37-42)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9192089,
+    "lat": 19.1309675
+  },
+  {
+    "id": "building:2B-9 (49-54)",
+    "name": "2B-9 (49-54)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90929080000001,
+    "lat": 19.1242142
+  },
+  {
+    "id": "building:A91 Eco Hub",
+    "name": "A91 Eco Hub",
+    "short": "",
+    "category": "university",
+    "lng": 72.91814882729352,
+    "lat": 19.131431857795082
+  },
+  {
+    "id": "building:ASPIRE Research Park",
+    "name": "ASPIRE Research Park",
+    "short": "",
+    "category": "university",
+    "lng": 72.90335124946009,
+    "lat": 19.137421041085386
+  },
+  {
+    "id": "building:Academic Science Block-1",
+    "name": "Academic Science Block-1",
+    "short": "",
+    "category": "construction",
+    "lng": 72.9192448232808,
+    "lat": 19.131527765844844
+  },
+  {
+    "id": "building:Academic Science Block-2",
+    "name": "Academic Science Block-2",
+    "short": "",
+    "category": "construction",
+    "lng": 72.91918142699537,
+    "lat": 19.132351334773407
+  },
+  {
+    "id": "building:Advanced Centre for Research in Electronics",
+    "name": "Advanced Centre for Research in Electronics",
+    "short": "CARE",
+    "category": "university",
+    "lng": 72.91574555,
+    "lat": 19.13517555
+  },
+  {
+    "id": "building:Aerospace Department",
+    "name": "Aerospace Department",
+    "short": "",
+    "category": "university",
+    "lng": 72.91855740242818,
+    "lat": 19.1312107014311
+  },
+  {
+    "id": "building:Aerospace Engineering (Annex) + HSS",
+    "name": "Aerospace Engineering (Annex) + HSS",
+    "short": "HSS + Aero Annex",
+    "category": "university",
+    "lng": 72.91762637283206,
+    "lat": 19.13125755201602
+  },
+  {
+    "id": "building:Ananta",
+    "name": "Ananta",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91649165,
+    "lat": 19.13844925
+  },
+  {
+    "id": "building:Applied Materials Exploration Centre",
+    "name": "Applied Materials Exploration Centre",
+    "short": "",
+    "category": "university",
+    "lng": 72.91885135306784,
+    "lat": 19.135274071642534
+  },
+  {
+    "id": "building:Aravali",
+    "name": "Aravali",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91600872299489,
+    "lat": 19.137575911043097
+  },
+  {
+    "id": "building:B - 10(39-42)",
+    "name": "B - 10(39-42)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91564658276438,
+    "lat": 19.12797059902364
+  },
+  {
+    "id": "building:B - 12(47-50)",
+    "name": "B - 12(47-50)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91423132884236,
+    "lat": 19.126694087490407
+  },
+  {
+    "id": "building:B - 13(51-54)",
+    "name": "B - 13(51-54)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91443912084931,
+    "lat": 19.127659987891033
+  },
+  {
+    "id": "building:B - 15(59-62)",
+    "name": "B - 15(59-62)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9147459774068,
+    "lat": 19.126870199908538
+  },
+  {
+    "id": "building:B - 2(7-10)",
+    "name": "B - 2(7-10)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91625115,
+    "lat": 19.127886450000002
+  },
+  {
+    "id": "building:B - 3(11-14)",
+    "name": "B - 3(11-14)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9164908167257,
+    "lat": 19.127328899850383
+  },
+  {
+    "id": "building:B - 4(15-18)",
+    "name": "B - 4(15-18)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91675133596607,
+    "lat": 19.12679668035185
+  },
+  {
+    "id": "building:B - 5(19-22)",
+    "name": "B - 5(19-22)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91695444977437,
+    "lat": 19.126373866673184
+  },
+  {
+    "id": "building:B - 8(31-34)",
+    "name": "B - 8(31-34)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91621785,
+    "lat": 19.1268263
+  },
+  {
+    "id": "building:B - 9(35-38)",
+    "name": "B - 9(35-38)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91582633045871,
+    "lat": 19.12748582500786
+  },
+  {
+    "id": "building:B -7(27-30)",
+    "name": "B -7(27-30)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91643614193956,
+    "lat": 19.126300827371153
+  },
+  {
+    "id": "building:B-11(43-46)",
+    "name": "B-11(43-46)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91426747398751,
+    "lat": 19.127211427774206
+  },
+  {
+    "id": "building:B-14 (55- 58)",
+    "name": "B-14 (55- 58)",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91400720387098,
+    "lat": 19.128478223639895
+  },
+  {
+    "id": "building:B-19 Jayantia Building (75-98)",
+    "name": "B-19 Jayantia Building (75-98)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91356657181002,
+    "lat": 19.12464162067079
+  },
+  {
+    "id": "building:B-2 (7-10)",
+    "name": "B-2 (7-10)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91310466341305,
+    "lat": 19.12461127599275
+  },
+  {
+    "id": "building:B1 (1-6)",
+    "name": "B1 (1-6)",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91490394401326,
+    "lat": 19.128638783855195
+  },
+  {
+    "id": "building:B16(63-66)",
+    "name": "B16(63-66)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91459576704342,
+    "lat": 19.126399466004226
+  },
+  {
+    "id": "building:Bungalow 1 (Directors Bungalow)",
+    "name": "Bungalow 1 (Directors Bungalow)",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91499209499868,
+    "lat": 19.12783599776814
+  },
+  {
+    "id": "building:Bungalow 10",
+    "name": "Bungalow 10",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91504795,
+    "lat": 19.12570345
+  },
+  {
+    "id": "building:Bungalow 11",
+    "name": "Bungalow 11",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.915115,
+    "lat": 19.12598125
+  },
+  {
+    "id": "building:Bungalow 12",
+    "name": "Bungalow 12",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.9151379703669,
+    "lat": 19.126232442727286
+  },
+  {
+    "id": "building:Bungalow 13",
+    "name": "Bungalow 13",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91445255,
+    "lat": 19.1283174
+  },
+  {
+    "id": "building:Bungalow 14",
+    "name": "Bungalow 14",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91563807971453,
+    "lat": 19.136225062004485
+  },
+  {
+    "id": "building:Bungalow 15",
+    "name": "Bungalow 15",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91567712946454,
+    "lat": 19.13636241131144
+  },
+  {
+    "id": "building:Bungalow 16",
+    "name": "Bungalow 16",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91569514999999,
+    "lat": 19.136505
+  },
+  {
+    "id": "building:Bungalow 17",
+    "name": "Bungalow 17",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91574546615857,
+    "lat": 19.13665171815337
+  },
+  {
+    "id": "building:Bungalow 18",
+    "name": "Bungalow 18",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91578425,
+    "lat": 19.1367846
+  },
+  {
+    "id": "building:Bungalow 19",
+    "name": "Bungalow 19",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.9158367,
+    "lat": 19.1369437
+  },
+  {
+    "id": "building:Bungalow 2",
+    "name": "Bungalow 2",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91506885240757,
+    "lat": 19.1274279071009
+  },
+  {
+    "id": "building:Bungalow 3",
+    "name": "Bungalow 3",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91524096651173,
+    "lat": 19.127095351956
+  },
+  {
+    "id": "building:Bungalow 4",
+    "name": "Bungalow 4",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91534517036534,
+    "lat": 19.126717145833016
+  },
+  {
+    "id": "building:Bungalow 5",
+    "name": "Bungalow 5",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.9155537004809,
+    "lat": 19.1263976144489
+  },
+  {
+    "id": "building:Bungalow 6",
+    "name": "Bungalow 6",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.9157441004809,
+    "lat": 19.1260401144489
+  },
+  {
+    "id": "building:Bungalow 7",
+    "name": "Bungalow 7",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91591199285571,
+    "lat": 19.125730903618432
+  },
+  {
+    "id": "building:Bungalow 8",
+    "name": "Bungalow 8",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.91597744423947,
+    "lat": 19.125342138061335
+  },
+  {
+    "id": "building:Bungalow 9",
+    "name": "Bungalow 9",
+    "short": "",
+    "category": "bungalow",
+    "lng": 72.9149648,
+    "lat": 19.1254782
+  },
+  {
+    "id": "building:C-10 (61-66)",
+    "name": "C-10 (61-66)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91697725,
+    "lat": 19.1274505
+  },
+  {
+    "id": "building:C-11 (67-72)",
+    "name": "C-11 (67-72)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91751396447552,
+    "lat": 19.126458436880334
+  },
+  {
+    "id": "building:C-12 (73-78)",
+    "name": "C-12 (73-78)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91744566696936,
+    "lat": 19.12672230909754
+  },
+  {
+    "id": "building:C-13 (79-84)",
+    "name": "C-13 (79-84)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9177022037875,
+    "lat": 19.126758775994624
+  },
+  {
+    "id": "building:C-14 (85-90)",
+    "name": "C-14 (85-90)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9179616,
+    "lat": 19.1270016
+  },
+  {
+    "id": "building:C-16 (97 -102)",
+    "name": "C-16 (97 -102)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91784496529095,
+    "lat": 19.12735554504447
+  },
+  {
+    "id": "building:C-6 (37 -42)",
+    "name": "C-6 (37 -42)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91819966365466,
+    "lat": 19.128399218890376
+  },
+  {
+    "id": "building:C-7 (43 -48)",
+    "name": "C-7 (43 -48)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91804309999999,
+    "lat": 19.1282405
+  },
+  {
+    "id": "building:C-8 (49-54)",
+    "name": "C-8 (49-54)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91731152754555,
+    "lat": 19.127518296816422
+  },
+  {
+    "id": "building:C-9 (55-60)",
+    "name": "C-9 (55-60)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91716161538143,
+    "lat": 19.12719950109606
+  },
+  {
+    "id": "building:C14 (85-90)",
+    "name": "C14 (85-90)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91820110857891,
+    "lat": 19.127285755648092
+  },
+  {
+    "id": "building:C15 (91-96)",
+    "name": "C15 (91-96)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91846517362687,
+    "lat": 19.12754338829695
+  },
+  {
+    "id": "building:C18 (109-114)",
+    "name": "C18 (109-114)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.918661,
+    "lat": 19.12781005
+  },
+  {
+    "id": "building:CAD Centre",
+    "name": "CAD Centre",
+    "short": "",
+    "category": "university",
+    "lng": 72.918592250558,
+    "lat": 19.132165949965806
+  },
+  {
+    "id": "building:CEN",
+    "name": "CEN",
+    "short": "",
+    "category": "university",
+    "lng": 72.91760594100288,
+    "lat": 19.13187452155723
+  },
+  {
+    "id": "building:COPT - Aerospace (New) Department",
+    "name": "COPT - Aerospace (New) Department",
+    "short": "",
+    "category": "university",
+    "lng": 72.90484378242441,
+    "lat": 19.13794943788754
+  },
+  {
+    "id": "building:CSRE Building",
+    "name": "CSRE Building",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91612107431234,
+    "lat": 19.13639457298917
+  },
+  {
+    "id": "building:CTR Building 19 (115-126)",
+    "name": "CTR Building 19 (115-126)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91520909213158,
+    "lat": 19.125117350045898
+  },
+  {
+    "id": "building:CTR Building 20 (127-138)",
+    "name": "CTR Building 20 (127-138)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91470605239721,
+    "lat": 19.1250103789561
+  },
+  {
+    "id": "building:Campus School",
+    "name": "Campus School",
+    "short": "",
+    "category": "school",
+    "lng": 72.91804497963604,
+    "lat": 19.12774592261621
+  },
+  {
+    "id": "building:Center for Systems and Control Engineering (SysCon)",
+    "name": "Center for Systems and Control Engineering (SysCon)",
+    "short": "SysCon",
+    "category": "university",
+    "lng": 72.9157291,
+    "lat": 19.134730100000002
+  },
+  {
+    "id": "building:Centifuge Facility",
+    "name": "Centifuge Facility",
+    "short": "",
+    "category": "university",
+    "lng": 72.91686081437219,
+    "lat": 19.13534861364015
+  },
+  {
+    "id": "building:Central Library",
+    "name": "Central Library",
+    "short": "",
+    "category": "university",
+    "lng": 72.91510561765537,
+    "lat": 19.134074373505634
+  },
+  {
+    "id": "building:Centre of Studies in Resources Engineering",
+    "name": "Centre of Studies in Resources Engineering",
+    "short": "CSRE",
+    "category": "university",
+    "lng": 72.91773353181283,
+    "lat": 19.13214599957634
+  },
+  {
+    "id": "building:Chemical Engineering UG Lab",
+    "name": "Chemical Engineering UG Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.90798196911301,
+    "lat": 19.13467879624137
+  },
+  {
+    "id": "building:Computer Science & Engineering Center (New)",
+    "name": "Computer Science & Engineering Center (New)",
+    "short": "CSE (New)",
+    "category": "university",
+    "lng": 72.91590939256453,
+    "lat": 19.131026327844523
+  },
+  {
+    "id": "building:Convocation Hall",
+    "name": "Convocation Hall",
+    "short": "",
+    "category": "university",
+    "lng": 72.91436873681536,
+    "lat": 19.131953860579706
+  },
+  {
+    "id": "building:DRDO (101-104, 201-204, 301-304, 401-404)",
+    "name": "DRDO (101-104, 201-204, 301-304, 401-404)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91471777378831,
+    "lat": 19.136927640915875
+  },
+  {
+    "id": "building:Department of Bio sciences and Bio engineering",
+    "name": "Department of Bio sciences and Bio engineering",
+    "short": "BSBE",
+    "category": "university",
+    "lng": 72.91795505534876,
+    "lat": 19.13080233895712
+  },
+  {
+    "id": "building:Department of Chemical Engineering and Chemistry",
+    "name": "Department of Chemical Engineering and Chemistry",
+    "short": "Chemical Engg & Chemistry",
+    "category": "university",
+    "lng": 72.91801315418687,
+    "lat": 19.130331789074255
+  },
+  {
+    "id": "building:Department of Civil engineering",
+    "name": "Department of Civil engineering",
+    "short": "Civil Engg",
+    "category": "university",
+    "lng": 72.91651031862891,
+    "lat": 19.13266117610084
+  },
+  {
+    "id": "building:Department of Electrical engineering",
+    "name": "Department of Electrical engineering",
+    "short": "Electrical Engg",
+    "category": "university",
+    "lng": 72.91655588974423,
+    "lat": 19.131941451496804
+  },
+  {
+    "id": "building:Department of Energy Science and Engineering",
+    "name": "Department of Energy Science and Engineering",
+    "short": "DESE (Energy Science and Engineering)",
+    "category": "university",
+    "lng": 72.91878,
+    "lat": 19.13
+  },
+  {
+    "id": "building:Department of Metalurgical and Material Science Engineering",
+    "name": "Department of Metalurgical and Material Science Engineering",
+    "short": "Metallurgy (MEMS)",
+    "category": "university",
+    "lng": 72.91660106407376,
+    "lat": 19.131216198865804
+  },
+  {
+    "id": "building:Department of Physics",
+    "name": "Department of Physics",
+    "short": "",
+    "category": "university",
+    "lng": 72.91666285966049,
+    "lat": 19.130270221525464
+  },
+  {
+    "id": "building:Desai Sethi School of Entrepreneurship",
+    "name": "Desai Sethi School of Entrepreneurship",
+    "short": "DSSE",
+    "category": "university",
+    "lng": 72.91449180803394,
+    "lat": 19.13405928752266
+  },
+  {
+    "id": "building:ENELEK Power Sine lab",
+    "name": "ENELEK Power Sine lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.9168322470584,
+    "lat": 19.13405532369043
+  },
+  {
+    "id": "building:Earth Science Department",
+    "name": "Earth Science Department",
+    "short": "",
+    "category": "university",
+    "lng": 72.91779293743959,
+    "lat": 19.131711053150696
+  },
+  {
+    "id": "building:Electrical Engineering (Annex)",
+    "name": "Electrical Engineering (Annex)",
+    "short": "",
+    "category": "university",
+    "lng": 72.91727889543239,
+    "lat": 19.13186762428653
+  },
+  {
+    "id": "building:Energy Systems Lab",
+    "name": "Energy Systems Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91623562587353,
+    "lat": 19.13467768802375
+  },
+  {
+    "id": "building:Engineering Office",
+    "name": "Engineering Office",
+    "short": "",
+    "category": "service",
+    "lng": 72.91824595,
+    "lat": 19.1321465
+  },
+  {
+    "id": "building:Old CESE Building",
+    "name": "Old CESE Building",
+    "short": "",
+    "category": "university",
+    "lng": 72.9183424,
+    "lat": 19.13238325
+  },
+  {
+    "id": "building:Estate Office (Central Area)",
+    "name": "Estate Office (Central Area)",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91728333674638,
+    "lat": 19.12647107309848
+  },
+  {
+    "id": "building:F1 Shed , Virtual Labs",
+    "name": "F1 Shed , Virtual Labs",
+    "short": "",
+    "category": "garage",
+    "lng": 72.91896515438685,
+    "lat": 19.133515970152516
+  },
+  {
+    "id": "building:Fluid Mechanics and fluid power lab",
+    "name": "Fluid Mechanics and fluid power lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.9165549470584,
+    "lat": 19.134047623690428
+  },
+  {
+    "id": "building:GeoTechnical Engg. Lab",
+    "name": "GeoTechnical Engg. Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91665606348413,
+    "lat": 19.135085026164948
+  },
+  {
+    "id": "building:Geophysical and Multi-phase Flow Lab",
+    "name": "Geophysical and Multi-phase Flow Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91750094999999,
+    "lat": 19.13503815
+  },
+  {
+    "id": "building:Girish Gaitonde Building",
+    "name": "Girish Gaitonde Building",
+    "short": "",
+    "category": "university",
+    "lng": 72.91658711281227,
+    "lat": 19.131580815555996
+  },
+  {
+    "id": "building:Green House Lab",
+    "name": "Green House Lab",
+    "short": "",
+    "category": "greenhouse",
+    "lng": 72.91703651559904,
+    "lat": 19.138095965975598
+  },
+  {
+    "id": "building:Gulmohar",
+    "name": "Gulmohar",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91516014999999,
+    "lat": 19.129798100000002
+  },
+  {
+    "id": "building:Gymkhana",
+    "name": "Gymkhana",
+    "short": "",
+    "category": "sports_centre",
+    "lng": 72.91196560425612,
+    "lat": 19.13392690281797
+  },
+  {
+    "id": "building:H-15 Wing B",
+    "name": "H-15 Wing B",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91390299924835,
+    "lat": 19.138084869467693
+  },
+  {
+    "id": "building:H1 - 5 (49 - 60)",
+    "name": "H1 - 5 (49 - 60)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9165897186811,
+    "lat": 19.13690334483235
+  },
+  {
+    "id": "building:H1 - 6 - (61 - 72)",
+    "name": "H1 - 6 - (61 - 72)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91629361261624,
+    "lat": 19.136766947791823
+  },
+  {
+    "id": "building:H1 - 7 (73 - 84)",
+    "name": "H1 - 7 (73 - 84)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91676083912343,
+    "lat": 19.136589054795703
+  },
+  {
+    "id": "building:H1 - 8 - (85-96)",
+    "name": "H1 - 8 - (85-96)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91645875,
+    "lat": 19.13648655
+  },
+  {
+    "id": "building:H1 10 (109-120)",
+    "name": "H1 10 (109-120)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90851657142176,
+    "lat": 19.12518408600683
+  },
+  {
+    "id": "building:H1 11 (121-134)",
+    "name": "H1 11 (121-134)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90883634507541,
+    "lat": 19.12538462479244
+  },
+  {
+    "id": "building:H1 9 (97-108)",
+    "name": "H1 9 (97-108)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90853825924826,
+    "lat": 19.12493828329243
+  },
+  {
+    "id": "building:H1 BB (1-26)",
+    "name": "H1 BB (1-26)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90861627656584,
+    "lat": 19.126182536375687
+  },
+  {
+    "id": "building:H1-1 (1-12)",
+    "name": "H1-1 (1-12)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91107993742771,
+    "lat": 19.12423441998539
+  },
+  {
+    "id": "building:H1-12 (135 -151)",
+    "name": "H1-12 (135 -151)",
+    "short": "",
+    "category": "yes",
+    "lng": 72.9172985,
+    "lat": 19.13731845
+  },
+  {
+    "id": "building:H1-13 (152 -168)",
+    "name": "H1-13 (152 -168)",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91745280594267,
+    "lat": 19.137102285323156
+  },
+  {
+    "id": "building:H1-14 (169-176)(1A-2A)",
+    "name": "H1-14 (169-176)(1A-2A)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.917711,
+    "lat": 19.13567455
+  },
+  {
+    "id": "building:H1-2 (13-24)",
+    "name": "H1-2 (13-24)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91093983929927,
+    "lat": 19.12457921928257
+  },
+  {
+    "id": "building:H1-3 (25-36)",
+    "name": "H1-3 (25-36)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91062277300009,
+    "lat": 19.124461244008437
+  },
+  {
+    "id": "building:H1-4 (37-48)",
+    "name": "H1-4 (37-48)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9103166589621,
+    "lat": 19.124503944721166
+  },
+  {
+    "id": "building:H12/13/14 Mess",
+    "name": "H12/13/14 Mess",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90511113806421,
+    "lat": 19.13505942719087
+  },
+  {
+    "id": "building:H2 24 (185-192)",
+    "name": "H2 24 (185-192)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90859050219119,
+    "lat": 19.124653849745943
+  },
+  {
+    "id": "building:H2 24 (193-200)",
+    "name": "H2 24 (193-200)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90863867249867,
+    "lat": 19.12447401008008
+  },
+  {
+    "id": "building:H2 26 (201-208)",
+    "name": "H2 26 (201-208)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90856818257913,
+    "lat": 19.125433080633705
+  },
+  {
+    "id": "building:H2 27 (209-216)",
+    "name": "H2 27 (209-216)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90858276362114,
+    "lat": 19.12569548648478
+  },
+  {
+    "id": "building:H2 BB (1-18)",
+    "name": "H2 BB (1-18)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90856410608643,
+    "lat": 19.125952074665
+  },
+  {
+    "id": "building:H2 Canteen",
+    "name": "H2 Canteen",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91230304947432,
+    "lat": 19.136216060988016
+  },
+  {
+    "id": "building:H2-1 (1-8)",
+    "name": "H2-1 (1-8)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91269219941847,
+    "lat": 19.124504511635354
+  },
+  {
+    "id": "building:H2-10 (73-80)",
+    "name": "H2-10 (73-80)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91150501750205,
+    "lat": 19.124442204732272
+  },
+  {
+    "id": "building:H2-11 (81-88)",
+    "name": "H2-11 (81-88)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91160063145921,
+    "lat": 19.124723075097503
+  },
+  {
+    "id": "building:H2-12 (89-96)",
+    "name": "H2-12 (89-96)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91121071750204,
+    "lat": 19.12454520473227
+  },
+  {
+    "id": "building:H2-13 (97-104)",
+    "name": "H2-13 (97-104)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91003921038747,
+    "lat": 19.12436116518326
+  },
+  {
+    "id": "building:H2-14 (105-112)",
+    "name": "H2-14 (105-112)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90979156541047,
+    "lat": 19.12447252004379
+  },
+  {
+    "id": "building:H2-15 (113-120)",
+    "name": "H2-15 (113-120)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9096202,
+    "lat": 19.124631700000002
+  },
+  {
+    "id": "building:H2-16 (121-128)",
+    "name": "H2-16 (121-128)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90958019531332,
+    "lat": 19.124974330208882
+  },
+  {
+    "id": "building:H2-2 (9-16)",
+    "name": "H2-2 (9-16)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91288849941847,
+    "lat": 19.124744011635354
+  },
+  {
+    "id": "building:H2-29 (233-248)",
+    "name": "H2-29 (233-248)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90929522336828,
+    "lat": 19.12470590369689
+  },
+  {
+    "id": "building:H2-3 (17-24)",
+    "name": "H2-3 (17-24)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91293349104791,
+    "lat": 19.12502122777224
+  },
+  {
+    "id": "building:H2-4 (25-32)",
+    "name": "H2-4 (25-32)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91244331693744,
+    "lat": 19.124625273598188
+  },
+  {
+    "id": "building:H2-5 (33-40)",
+    "name": "H2-5 (33-40)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91253452891438,
+    "lat": 19.124927899335244
+  },
+  {
+    "id": "building:H2-6 (57-64)",
+    "name": "H2-6 (57-64)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.912098969128,
+    "lat": 19.124480492643947
+  },
+  {
+    "id": "building:H2-7 (49-56)",
+    "name": "H2-7 (49-56)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.912187169128,
+    "lat": 19.124761492643948
+  },
+  {
+    "id": "building:H2-8 (57-64)",
+    "name": "H2-8 (57-64)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91184679126194,
+    "lat": 19.1245966528499
+  },
+  {
+    "id": "building:H2-9 (65-72)",
+    "name": "H2-9 (65-72)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9119346467495,
+    "lat": 19.124889432700776
+  },
+  {
+    "id": "building:H6 Mess",
+    "name": "H6 Mess",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90742597772781,
+    "lat": 19.13550977824813
+  },
+  {
+    "id": "building:H9 Mess",
+    "name": "H9 Mess",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90851105904969,
+    "lat": 19.135655720634297
+  },
+  {
+    "id": "building:Himadri",
+    "name": "Himadri",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91544867806606,
+    "lat": 19.125446359011494
+  },
+  {
+    "id": "building:Hospital",
+    "name": "Hospital",
+    "short": "",
+    "category": "hospital",
+    "lng": 72.91427031571463,
+    "lat": 19.130908250155866
+  },
+  {
+    "id": "building:Hostel 1",
+    "name": "Hostel 1",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91391625517329,
+    "lat": 19.136655340106838
+  },
+  {
+    "id": "building:Hostel 11",
+    "name": "Hostel 11",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91185504585691,
+    "lat": 19.133036253180023
+  },
+  {
+    "id": "building:Hostel 12",
+    "name": "Hostel 12",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90466579753857,
+    "lat": 19.135486983067032
+  },
+  {
+    "id": "building:Hostel 12 D",
+    "name": "Hostel 12 D",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90538155,
+    "lat": 19.1357432
+  },
+  {
+    "id": "building:Hostel 13",
+    "name": "Hostel 13",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90485036535162,
+    "lat": 19.13419085526695
+  },
+  {
+    "id": "building:Hostel 14 A",
+    "name": "Hostel 14 A",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90587611687299,
+    "lat": 19.13439090574933
+  },
+  {
+    "id": "building:Hostel 14 B",
+    "name": "Hostel 14 B",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90606094493461,
+    "lat": 19.134689355423593
+  },
+  {
+    "id": "building:Hostel 14 C",
+    "name": "Hostel 14 C",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90610225,
+    "lat": 19.1350348
+  },
+  {
+    "id": "building:Hostel 15 C",
+    "name": "Hostel 15 C",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91431975667673,
+    "lat": 19.137785584087467
+  },
+  {
+    "id": "building:Hostel 15A",
+    "name": "Hostel 15A",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91386987362228,
+    "lat": 19.13760110179777
+  },
+  {
+    "id": "building:Hostel 16 A",
+    "name": "Hostel 16 A",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91312631695727,
+    "lat": 19.13774963590519
+  },
+  {
+    "id": "building:Hostel 16 A Wing",
+    "name": "Hostel 16 A Wing",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91312953496887,
+    "lat": 19.138216850378083
+  },
+  {
+    "id": "building:Hostel 16 B Wing",
+    "name": "Hostel 16 B Wing",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91267919422754,
+    "lat": 19.137991942407655
+  },
+  {
+    "id": "building:Hostel 17",
+    "name": "Hostel 17",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90837960846454,
+    "lat": 19.134185549180433
+  },
+  {
+    "id": "building:Hostel 18",
+    "name": "Hostel 18",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90930862325907,
+    "lat": 19.136544140263208
+  },
+  {
+    "id": "building:Hostel 19",
+    "name": "Hostel 19",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90807133761233,
+    "lat": 19.13653944516651
+  },
+  {
+    "id": "building:Hostel 2",
+    "name": "Hostel 2",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91262449501681,
+    "lat": 19.13699828021236
+  },
+  {
+    "id": "building:Hostel 21",
+    "name": "Hostel 21",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91144047867904,
+    "lat": 19.132967472356135
+  },
+  {
+    "id": "building:Hostel 3",
+    "name": "Hostel 3",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91145390943727,
+    "lat": 19.136637734545715
+  },
+  {
+    "id": "building:Hostel 4",
+    "name": "Hostel 4",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91010767606438,
+    "lat": 19.13646807947188
+  },
+  {
+    "id": "building:Hostel 5 A",
+    "name": "Hostel 5 A",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90959675,
+    "lat": 19.13479345
+  },
+  {
+    "id": "building:Hostel 5 B",
+    "name": "Hostel 5 B",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90966805752468,
+    "lat": 19.135002149782338
+  },
+  {
+    "id": "building:Hostel 5 C",
+    "name": "Hostel 5 C",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90973995,
+    "lat": 19.13520635
+  },
+  {
+    "id": "building:Hostel 6 A",
+    "name": "Hostel 6 A",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90718152003048,
+    "lat": 19.135859835159355
+  },
+  {
+    "id": "building:Hostel 6 B",
+    "name": "Hostel 6 B",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90697584624084,
+    "lat": 19.135916671439713
+  },
+  {
+    "id": "building:Hostel 6 C",
+    "name": "Hostel 6 C",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90667498991523,
+    "lat": 19.135978559384537
+  },
+  {
+    "id": "building:Hostel 7",
+    "name": "Hostel 7",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91087989997007,
+    "lat": 19.133424174592886
+  },
+  {
+    "id": "building:Hostel 8",
+    "name": "Hostel 8",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91121408842648,
+    "lat": 19.133697374781576
+  },
+  {
+    "id": "building:Hostel 9 A",
+    "name": "Hostel 9 A",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90804299784578,
+    "lat": 19.135656645945076
+  },
+  {
+    "id": "building:Hostel 9 B",
+    "name": "Hostel 9 B",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90823547520813,
+    "lat": 19.135608252913904
+  },
+  {
+    "id": "building:Hostel 9 C",
+    "name": "Hostel 9 C",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.90866182828168,
+    "lat": 19.135488736338257
+  },
+  {
+    "id": "building:Hostel No 10",
+    "name": "Hostel No 10",
+    "short": "",
+    "category": "dormitory",
+    "lng": 72.91579332001567,
+    "lat": 19.128896966485915
+  },
+  {
+    "id": "building:Hostel-1, 22kV Sub-station",
+    "name": "Hostel-1, 22kV Sub-station",
+    "short": "",
+    "category": "service",
+    "lng": 72.91492742838709,
+    "lat": 19.136160855783633
+  },
+  {
+    "id": "building:Hydraulics Lab",
+    "name": "Hydraulics Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91663041872022,
+    "lat": 19.134760941938207
+  },
+  {
+    "id": "building:Hydraulics Lab Workshop",
+    "name": "Hydraulics Lab Workshop",
+    "short": "",
+    "category": "university",
+    "lng": 72.91644363283682,
+    "lat": 19.13480197059032
+  },
+  {
+    "id": "building:Indoor Basketball Court",
+    "name": "Indoor Basketball Court",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91158398122467,
+    "lat": 19.135620491405472
+  },
+  {
+    "id": "building:Industrial Design Center",
+    "name": "Industrial Design Center",
+    "short": "",
+    "category": "university",
+    "lng": 72.9172626549734,
+    "lat": 19.13343077513043
+  },
+  {
+    "id": "building:Industrial Engineering and Operations Research",
+    "name": "Industrial Engineering and Operations Research",
+    "short": "IEOR",
+    "category": "university",
+    "lng": 72.91804604476475,
+    "lat": 19.131028660394787
+  },
+  {
+    "id": "building:Integrated Carbon Capture, Utilisation and Storage Field Laboratory Facility",
+    "name": "Integrated Carbon Capture, Utilisation and Storage Field Laboratory Facility",
+    "short": "CCUS Field Lab",
+    "category": "university",
+    "lng": 72.90957038586195,
+    "lat": 19.134298029300496
+  },
+  {
+    "id": "building:Jal Vihar Guest House",
+    "name": "Jal Vihar Guest House",
+    "short": "",
+    "category": "hotel",
+    "lng": 72.91413231856899,
+    "lat": 19.129141702745812
+  },
+  {
+    "id": "building:KReSIT",
+    "name": "KReSIT",
+    "short": "",
+    "category": "university",
+    "lng": 72.91587414864189,
+    "lat": 19.13048115716866
+  },
+  {
+    "id": "building:KV-1 (KV1-KV5)",
+    "name": "KV-1 (KV1-KV5)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91843975,
+    "lat": 19.128366
+  },
+  {
+    "id": "building:KV-2 (KV6-KV11)",
+    "name": "KV-2 (KV6-KV11)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9184036,
+    "lat": 19.1281745
+  },
+  {
+    "id": "building:Kendriya Vidyalaya",
+    "name": "Kendriya Vidyalaya",
+    "short": "",
+    "category": "school",
+    "lng": 72.91869004975052,
+    "lat": 19.128835576221373
+  },
+  {
+    "id": "building:Kendriya Vidyalaya Regional Office",
+    "name": "Kendriya Vidyalaya Regional Office",
+    "short": "",
+    "category": "office",
+    "lng": 72.9186559,
+    "lat": 19.128191400000002
+  },
+  {
+    "id": "building:Lake Side Gate (Gate 1)",
+    "name": "Lake Side Gate (Gate 1)",
+    "short": "",
+    "category": "building",
+    "lng": 72.9113718,
+    "lat": 19.1238971
+  },
+  {
+    "id": "building:Lecture Hall",
+    "name": "Lecture Hall",
+    "short": "",
+    "category": "university",
+    "lng": 72.91671375395191,
+    "lat": 19.13076579441761
+  },
+  {
+    "id": "building:Lecture Hall Complex 3",
+    "name": "Lecture Hall Complex 3",
+    "short": "",
+    "category": "university",
+    "lng": 72.91750105541827,
+    "lat": 19.13080472818649
+  },
+  {
+    "id": "building:MW 1",
+    "name": "MW 1",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91353096748935,
+    "lat": 19.138382540348534
+  },
+  {
+    "id": "building:MW 2",
+    "name": "MW 2",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91398238459529,
+    "lat": 19.138675550645694
+  },
+  {
+    "id": "building:Machine Lab",
+    "name": "Machine Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91773864705668,
+    "lat": 19.134076123702823
+  },
+  {
+    "id": "building:Machine Tool Lab",
+    "name": "Machine Tool Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.9179315467065,
+    "lat": 19.13355872406826
+  },
+  {
+    "id": "building:Main Gate (Gate 2)",
+    "name": "Main Gate (Gate 2)",
+    "short": "",
+    "category": "building",
+    "lng": 72.9165831,
+    "lat": 19.1253176
+  },
+  {
+    "id": "building:Main Power House",
+    "name": "Main Power House",
+    "short": "",
+    "category": "service",
+    "lng": 72.91838768388881,
+    "lat": 19.1348099745302
+  },
+  {
+    "id": "building:Market Gate (Gate 3)",
+    "name": "Market Gate (Gate 3)",
+    "short": "",
+    "category": "building",
+    "lng": 72.9192545,
+    "lat": 19.1284176
+  },
+  {
+    "id": "building:Married Research Scholar's Building",
+    "name": "Married Research Scholar's Building",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91844339466667,
+    "lat": 19.135299735921915
+  },
+  {
+    "id": "building:Mathematics Department",
+    "name": "Mathematics Department",
+    "short": "",
+    "category": "university",
+    "lng": 72.91581847623965,
+    "lat": 19.134074324781363
+  },
+  {
+    "id": "building:Mechanical Engineering Department",
+    "name": "Mechanical Engineering Department",
+    "short": "Mechanical Engg",
+    "category": "university",
+    "lng": 72.91643048023272,
+    "lat": 19.133358339692357
+  },
+  {
+    "id": "building:Metal Forming Lab",
+    "name": "Metal Forming Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91696214004263,
+    "lat": 19.134788461911057
+  },
+  {
+    "id": "building:Monash Research Centre",
+    "name": "Monash Research Centre",
+    "short": "",
+    "category": "university",
+    "lng": 72.9191014867485,
+    "lat": 19.133132110199163
+  },
+  {
+    "id": "building:N3 Bay",
+    "name": "N3 Bay",
+    "short": "",
+    "category": "university",
+    "lng": 72.9174486,
+    "lat": 19.134014999999998
+  },
+  {
+    "id": "building:Nandan Nilekani Main Building",
+    "name": "Nandan Nilekani Main Building",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91525590485683,
+    "lat": 19.132909424723167
+  },
+  {
+    "id": "building:National Centre for Aerospace Innovation and Research",
+    "name": "National Centre for Aerospace Innovation and Research",
+    "short": "NCAIR",
+    "category": "university",
+    "lng": 72.917865,
+    "lat": 19.13506
+  },
+  {
+    "id": "building:New SAC",
+    "name": "New SAC",
+    "short": "",
+    "category": "yes",
+    "lng": 72.913903528845,
+    "lat": 19.13435544847688
+  },
+  {
+    "id": "building:Nilgiri (268-326)",
+    "name": "Nilgiri (268-326)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9168276,
+    "lat": 19.12911015
+  },
+  {
+    "id": "building:OLD CSE",
+    "name": "OLD CSE",
+    "short": "",
+    "category": "university",
+    "lng": 72.91619817578994,
+    "lat": 19.134103798666413
+  },
+  {
+    "id": "building:Ortho Cad Lab",
+    "name": "Ortho Cad Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91891520005508,
+    "lat": 19.134074017101433
+  },
+  {
+    "id": "building:PC Saxena Auditorium LT",
+    "name": "PC Saxena Auditorium LT",
+    "short": "",
+    "category": "university",
+    "lng": 72.91581630757403,
+    "lat": 19.132332616649606
+  },
+  {
+    "id": "building:PG Lab (Annex)",
+    "name": "PG Lab (Annex)",
+    "short": "",
+    "category": "university",
+    "lng": 72.91893780000001,
+    "lat": 19.1322144
+  },
+  {
+    "id": "building:PHO",
+    "name": "PHO",
+    "short": "",
+    "category": "office",
+    "lng": 72.907514388873,
+    "lat": 19.134880330692233
+  },
+  {
+    "id": "building:Padmavihar Guest House",
+    "name": "Padmavihar Guest House",
+    "short": "",
+    "category": "hotel",
+    "lng": 72.91429158241735,
+    "lat": 19.12976502240187
+  },
+  {
+    "id": "building:Post Office",
+    "name": "Post Office",
+    "short": "",
+    "category": "office",
+    "lng": 72.91928349229087,
+    "lat": 19.128810710185785
+  },
+  {
+    "id": "building:Project staff reisdence",
+    "name": "Project staff reisdence",
+    "short": "",
+    "category": "residential",
+    "lng": 72.90975153985426,
+    "lat": 19.135524261714554
+  },
+  {
+    "id": "building:QIP -1 (1-16)",
+    "name": "QIP -1 (1-16)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91822442647306,
+    "lat": 19.136046203484973
+  },
+  {
+    "id": "building:QIP -2 (17-35)",
+    "name": "QIP -2 (17-35)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91822173990799,
+    "lat": 19.136398394871126
+  },
+  {
+    "id": "building:RM Lab",
+    "name": "RM Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91891444988991,
+    "lat": 19.133759721106994
+  },
+  {
+    "id": "building:Rahul Bajaj Technology Innovation Centre",
+    "name": "Rahul Bajaj Technology Innovation Centre",
+    "short": "RBTIC",
+    "category": "university",
+    "lng": 72.91847969965323,
+    "lat": 19.13283355009066
+  },
+  {
+    "id": "building:Reading Room 1",
+    "name": "Reading Room 1",
+    "short": "",
+    "category": "residential",
+    "lng": 72.90957727300581,
+    "lat": 19.134917661800998
+  },
+  {
+    "id": "building:Reading Room 2",
+    "name": "Reading Room 2",
+    "short": "",
+    "category": "residential",
+    "lng": 72.90965442002336,
+    "lat": 19.13511744446635
+  },
+  {
+    "id": "building:Refrigeration and Cryogencis lab",
+    "name": "Refrigeration and Cryogencis lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91711504705668,
+    "lat": 19.134080523702824
+  },
+  {
+    "id": "building:SAC",
+    "name": "SAC",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91374698459603,
+    "lat": 19.1351237831795
+  },
+  {
+    "id": "building:SAMEER Scientist Hostel",
+    "name": "SAMEER Scientist Hostel",
+    "short": "",
+    "category": "residential",
+    "lng": 72.91556471674664,
+    "lat": 19.14000010010386
+  },
+  {
+    "id": "building:SITAC",
+    "name": "SITAC",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91764898572991,
+    "lat": 19.133402434034263
+  },
+  {
+    "id": "building:SOM",
+    "name": "SOM",
+    "short": "",
+    "category": "university",
+    "lng": 72.9157336576026,
+    "lat": 19.13169533232719
+  },
+  {
+    "id": "building:SRE Substation Unit",
+    "name": "SRE Substation Unit",
+    "short": "",
+    "category": "university",
+    "lng": 72.91597345,
+    "lat": 19.1346137
+  },
+  {
+    "id": "building:Sahyadri(151-168)",
+    "name": "Sahyadri(151-168)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91675144848058,
+    "lat": 19.137393347335546
+  },
+  {
+    "id": "building:Satpura (123-146)",
+    "name": "Satpura (123-146)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91732186823373,
+    "lat": 19.12862053359599
+  },
+  {
+    "id": "building:Shivalik (187-240)",
+    "name": "Shivalik (187-240)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9170125514917,
+    "lat": 19.12815437666014
+  },
+  {
+    "id": "building:Society for Applied Microwave Electronics Engineering & Research",
+    "name": "Society for Applied Microwave Electronics Engineering & Research",
+    "short": "SAMEER",
+    "category": "industrial",
+    "lng": 72.91542065281403,
+    "lat": 19.13880037546921
+  },
+  {
+    "id": "building:Staff Canteen",
+    "name": "Staff Canteen",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91489666636059,
+    "lat": 19.133187182918665
+  },
+  {
+    "id": "building:Staff Hostel",
+    "name": "Staff Hostel",
+    "short": "",
+    "category": "residential",
+    "lng": 72.91239246196203,
+    "lat": 19.132384456415313
+  },
+  {
+    "id": "building:Staff Hostel Annexe",
+    "name": "Staff Hostel Annexe",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91210399588229,
+    "lat": 19.13213897039753
+  },
+  {
+    "id": "building:Steam Power Lab",
+    "name": "Steam Power Lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91735345,
+    "lat": 19.13469065
+  },
+  {
+    "id": "building:Structural Evaluation & Material Testing Lab",
+    "name": "Structural Evaluation & Material Testing Lab",
+    "short": "Structures Lab",
+    "category": "university",
+    "lng": 72.91712946769768,
+    "lat": 19.134792755697887
+  },
+  {
+    "id": "building:Tansa House",
+    "name": "Tansa House",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90976275682137,
+    "lat": 19.135886709323053
+  },
+  {
+    "id": "building:Thermal Hydraulic Test Facility",
+    "name": "Thermal Hydraulic Test Facility",
+    "short": "",
+    "category": "university",
+    "lng": 72.91760565,
+    "lat": 19.1345684
+  },
+  {
+    "id": "building:Thermodynamics lab",
+    "name": "Thermodynamics lab",
+    "short": "",
+    "category": "university",
+    "lng": 72.91759097463742,
+    "lat": 19.13478556353298
+  },
+  {
+    "id": "building:Tulsi A Wing",
+    "name": "Tulsi A Wing",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91582144284733,
+    "lat": 19.138138075650286
+  },
+  {
+    "id": "building:Tulsi B Wing",
+    "name": "Tulsi B Wing",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91611121401802,
+    "lat": 19.13808042201379
+  },
+  {
+    "id": "building:Tulsi C Wing",
+    "name": "Tulsi C Wing",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91638680575775,
+    "lat": 19.138031439269582
+  },
+  {
+    "id": "building:Type 1 - 10(109-120)",
+    "name": "Type 1 - 10(109-120)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91422202455782,
+    "lat": 19.138424221732063
+  },
+  {
+    "id": "building:Type 1 - 22 (310 - 321)",
+    "name": "Type 1 - 22 (310 - 321)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.90631235000001,
+    "lat": 19.13631935
+  },
+  {
+    "id": "building:Type1 -13 (145-156)",
+    "name": "Type1 -13 (145-156)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9171831,
+    "lat": 19.13685695
+  },
+  {
+    "id": "building:Type1 -14 (157-168)",
+    "name": "Type1 -14 (157-168)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91710195,
+    "lat": 19.137136950000002
+  },
+  {
+    "id": "building:Type1 -16 (181-192)",
+    "name": "Type1 -16 (181-192)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91744195,
+    "lat": 19.1366656
+  },
+  {
+    "id": "building:Type1 -17 (193 -208)",
+    "name": "Type1 -17 (193 -208)",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91769207573705,
+    "lat": 19.136619196831457
+  },
+  {
+    "id": "building:Type1 -18 (209 -224)",
+    "name": "Type1 -18 (209 -224)",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91769205,
+    "lat": 19.1367868
+  },
+  {
+    "id": "building:Type1 -8 (85-96)",
+    "name": "Type1 -8 (85-96)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9171603307433,
+    "lat": 19.13636976164341
+  },
+  {
+    "id": "building:Type1 -9 (97-108)",
+    "name": "Type1 -9 (97-108)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9174909,
+    "lat": 19.13642995
+  },
+  {
+    "id": "building:Type1- 6 (61-72)",
+    "name": "Type1- 6 (61-72)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.9175633,
+    "lat": 19.1360505
+  },
+  {
+    "id": "building:Type1-20 (290-309)",
+    "name": "Type1-20 (290-309)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91703965,
+    "lat": 19.13582875
+  },
+  {
+    "id": "building:Type1-7 (73-84)",
+    "name": "Type1-7 (73-84)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91724125,
+    "lat": 19.1359903
+  },
+  {
+    "id": "building:VanVihar",
+    "name": "VanVihar",
+    "short": "",
+    "category": "hotel",
+    "lng": 72.91478133608695,
+    "lat": 19.12975448480532
+  },
+  {
+    "id": "building:Vidya Nivas",
+    "name": "Vidya Nivas",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91766759525652,
+    "lat": 19.1380879314431
+  },
+  {
+    "id": "building:Vihar House (HPS1-HPS46)",
+    "name": "Vihar House (HPS1-HPS46)",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91752177446958,
+    "lat": 19.13540935523464
+  },
+  {
+    "id": "building:Viktor Menezes Convention Centre",
+    "name": "Viktor Menezes Convention Centre",
+    "short": "VMCC",
+    "category": "civic",
+    "lng": 72.91751528729391,
+    "lat": 19.132555172537323
+  },
+  {
+    "id": "building:Vindhya",
+    "name": "Vindhya",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91670058987562,
+    "lat": 19.13766891282686
+  },
+  {
+    "id": "building:White House A",
+    "name": "White House A",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91454757869525,
+    "lat": 19.12568966716019
+  },
+  {
+    "id": "building:White House B",
+    "name": "White House B",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91458755,
+    "lat": 19.1259213
+  },
+  {
+    "id": "building:Pre-Engineering Transit Building",
+    "name": "Pre-Engineering Transit Building",
+    "short": "",
+    "category": "university",
+    "lng": 72.917865,
+    "lat": 19.134865
+  },
+  {
+    "id": "building:Hillside Community Hall",
+    "name": "Hillside Community Hall",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91683,
+    "lat": 19.137055
+  },
+  {
+    "id": "building:Shri Hanuman Mandir Hillside",
+    "name": "Shri Hanuman Mandir Hillside",
+    "short": "",
+    "category": "temple",
+    "lng": 72.917,
+    "lat": 19.13631
+  },
+  {
+    "id": "building:Lakeside Community Hall",
+    "name": "Lakeside Community Hall",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91229,
+    "lat": 19.124215
+  },
+  {
+    "id": "building:Padmavati Devi Temple",
+    "name": "Padmavati Devi Temple",
+    "short": "",
+    "category": "temple",
+    "lng": 72.90911547735357,
+    "lat": 19.12572689666316
+  },
+  {
+    "id": "building:Gowshala",
+    "name": "Gowshala",
+    "short": "",
+    "category": "cowshed",
+    "lng": 72.90912,
+    "lat": 19.12612
+  },
+  {
+    "id": "building:Fruit and Vegetable Shop (Market Gate)",
+    "name": "Fruit and Vegetable Shop (Market Gate)",
+    "short": "",
+    "category": "retail",
+    "lng": 72.91929925,
+    "lat": 19.129179450000002
+  },
+  {
+    "id": "building:Tea and Dosa Shop (Market Gate)",
+    "name": "Tea and Dosa Shop (Market Gate)",
+    "short": "",
+    "category": "retail",
+    "lng": 72.91936452606754,
+    "lat": 19.129183388199184
+  },
+  {
+    "id": "building:Shakti Aahar Lunch Home",
+    "name": "Shakti Aahar Lunch Home",
+    "short": "",
+    "category": "retail",
+    "lng": 72.91942979999999,
+    "lat": 19.129187350000002
+  },
+  {
+    "id": "building:Cycle Repair Shop (Market Gate)",
+    "name": "Cycle Repair Shop (Market Gate)",
+    "short": "",
+    "category": "retail",
+    "lng": 72.91949507393245,
+    "lat": 19.129191311800817
+  },
+  {
+    "id": "building:Barber Shop (Market Gate)",
+    "name": "Barber Shop (Market Gate)",
+    "short": "",
+    "category": "retail",
+    "lng": 72.91956035,
+    "lat": 19.129195250000002
+  },
+  {
+    "id": "building:Popular Book Shop",
+    "name": "Popular Book Shop",
+    "short": "",
+    "category": "retail",
+    "lng": 72.9193581,
+    "lat": 19.12904795
+  },
+  {
+    "id": "building:Medical Shop (Market Gate)",
+    "name": "Medical Shop (Market Gate)",
+    "short": "",
+    "category": "retail",
+    "lng": 72.91952069999999,
+    "lat": 19.12905875
+  },
+  {
+    "id": "building:Fire and Safety Department",
+    "name": "Fire and Safety Department",
+    "short": "",
+    "category": "office",
+    "lng": 72.9120194,
+    "lat": 19.132590399999998
+  },
+  {
+    "id": "building:Estate Office (Hostel Area)",
+    "name": "Estate Office (Hostel Area)",
+    "short": "",
+    "category": "office",
+    "lng": 72.9119168,
+    "lat": 19.132671000000002
+  },
+  {
+    "id": "building:AB1",
+    "name": "AB1",
+    "short": "",
+    "category": "university",
+    "lng": 72.91818277423097,
+    "lat": 19.133597726144064
+  },
+  {
+    "id": "building:AB2",
+    "name": "AB2",
+    "short": "",
+    "category": "university",
+    "lng": 72.91814858148224,
+    "lat": 19.134065819321457
+  },
+  {
+    "id": "building:Gymkhana Ground",
+    "name": "Gymkhana Ground",
+    "short": "",
+    "category": "yes",
+    "lng": 72.91235,
+    "lat": 19.13465
+  },
+  {
+    "id": "building:Indoor Badminton Court",
+    "name": "Indoor Badminton Court",
+    "short": "",
+    "category": "sports_hall",
+    "lng": 72.91251477388684,
+    "lat": 19.13558261237108
+  },
+  {
+    "id": "building:B-17 (67-72)",
+    "name": "B-17 (67-72)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91622660441396,
+    "lat": 19.128548124758932
+  },
+  {
+    "id": "building:B-18 (73-74)",
+    "name": "B-18 (73-74)",
+    "short": "",
+    "category": "apartments",
+    "lng": 72.91624267498139,
+    "lat": 19.1291858853947
+  },
+  {
+    "id": "food:Amul parlour",
+    "name": "Amul parlour",
+    "short": "",
+    "category": "ice_cream",
+    "lng": 72.9057002,
+    "lat": 19.1350635
+  },
+  {
+    "id": "food:Annapurna Night Canteen (H14)",
+    "name": "Annapurna Night Canteen (H14)",
+    "short": "",
+    "category": "canteen",
+    "lng": 72.9060131,
+    "lat": 19.134705
+  },
+  {
+    "id": "food:Aroma Dhaba",
+    "name": "Aroma Dhaba",
+    "short": "",
+    "category": "restaurant",
+    "lng": 72.9144751,
+    "lat": 19.1358591
+  },
+  {
+    "id": "food:Badlu Canteen (KReSIT)",
+    "name": "Badlu Canteen (KReSIT)",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.91573,
+    "lat": 19.13068
+  },
+  {
+    "id": "food:Cafe '92",
+    "name": "Cafe '92",
+    "short": "",
+    "category": "restaurant",
+    "lng": 72.9158969,
+    "lat": 19.1320704
+  },
+  {
+    "id": "food:Cafe 97",
+    "name": "Cafe 97",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.9115016,
+    "lat": 19.1331878
+  },
+  {
+    "id": "food:Canara Bank",
+    "name": "Canara Bank",
+    "short": "",
+    "category": "bank",
+    "lng": 72.9151419,
+    "lat": 19.129793
+  },
+  {
+    "id": "food:CCD (ESE)",
+    "name": "CCD (ESE)",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.9187778,
+    "lat": 19.1302751
+  },
+  {
+    "id": "food:Chaat (H14)",
+    "name": "Chaat (H14)",
+    "short": "",
+    "category": "fast_food",
+    "lng": 72.9060131,
+    "lat": 19.134705
+  },
+  {
+    "id": "food:Chaayos (H5)",
+    "name": "Chaayos (H5)",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.909934,
+    "lat": 19.13468
+  },
+  {
+    "id": "food:Chaayos (PC Saxena)",
+    "name": "Chaayos (PC Saxena)",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.915548,
+    "lat": 19.1321137
+  },
+  {
+    "id": "food:ChEA Canteen",
+    "name": "ChEA Canteen",
+    "short": "",
+    "category": "canteen",
+    "lng": 72.9183643,
+    "lat": 19.1302357
+  },
+  {
+    "id": "food:Civil Café",
+    "name": "Civil Café",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.9164192,
+    "lat": 19.1326212
+  },
+  {
+    "id": "food:dhaba",
+    "name": "dhaba",
+    "short": "",
+    "category": "fast_food",
+    "lng": 72.9147178,
+    "lat": 19.1334245
+  },
+  {
+    "id": "food:Domino's",
+    "name": "Domino's",
+    "short": "",
+    "category": "fast_food",
+    "lng": 72.9145351,
+    "lat": 19.1358591
+  },
+  {
+    "id": "food:GG Building Cafe",
+    "name": "GG Building Cafe",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.9165849,
+    "lat": 19.1315872
+  },
+  {
+    "id": "food:Gulmohar Banquet",
+    "name": "Gulmohar Banquet",
+    "short": "",
+    "category": "events_venue",
+    "lng": 72.9151419,
+    "lat": 19.129793
+  },
+  {
+    "id": "food:Gulmohar Cafe",
+    "name": "Gulmohar Cafe",
+    "short": "",
+    "category": "restaurant",
+    "lng": 72.9151557,
+    "lat": 19.1300663
+  },
+  {
+    "id": "food:Gulmohar Restaurant",
+    "name": "Gulmohar Restaurant",
+    "short": "",
+    "category": "restaurant",
+    "lng": 72.9151419,
+    "lat": 19.129793
+  },
+  {
+    "id": "food:H1 Mess",
+    "name": "H1 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.91428,
+    "lat": 19.1366605
+  },
+  {
+    "id": "food:H10 Mess",
+    "name": "H10 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9157933,
+    "lat": 19.128891
+  },
+  {
+    "id": "food:H11 Mess",
+    "name": "H11 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9118548,
+    "lat": 19.1330237
+  },
+  {
+    "id": "food:H12/13/14 Mess",
+    "name": "H12/13/14 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9051111,
+    "lat": 19.1350532
+  },
+  {
+    "id": "food:H15 Mess",
+    "name": "H15 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9139921,
+    "lat": 19.137838
+  },
+  {
+    "id": "food:H16 Mess",
+    "name": "H16 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9130319,
+    "lat": 19.1379828
+  },
+  {
+    "id": "food:H17 Mess",
+    "name": "H17 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9083798,
+    "lat": 19.1341836
+  },
+  {
+    "id": "food:H18 Mess",
+    "name": "H18 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9093109,
+    "lat": 19.1365515
+  },
+  {
+    "id": "food:H19 Mess",
+    "name": "H19 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9076313,
+    "lat": 19.1365348
+  },
+  {
+    "id": "food:H1: Canteen",
+    "name": "H1: Canteen",
+    "short": "",
+    "category": "restaurant",
+    "lng": 72.9142729,
+    "lat": 19.1362888
+  },
+  {
+    "id": "food:H2 Canteen",
+    "name": "H2 Canteen",
+    "short": "",
+    "category": "fast_food",
+    "lng": 72.9123029,
+    "lat": 19.1362181
+  },
+  {
+    "id": "food:H2 Mess",
+    "name": "H2 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9126148,
+    "lat": 19.1369634
+  },
+  {
+    "id": "food:H3 canteen",
+    "name": "H3 canteen",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.911287,
+    "lat": 19.1363856
+  },
+  {
+    "id": "food:H3 Mess",
+    "name": "H3 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.911199,
+    "lat": 19.1362462
+  },
+  {
+    "id": "food:H4 Mess",
+    "name": "H4 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9102808,
+    "lat": 19.1365249
+  },
+  {
+    "id": "food:H5 Canteen",
+    "name": "H5 Canteen",
+    "short": "",
+    "category": "canteen",
+    "lng": 72.910077,
+    "lat": 19.135093
+  },
+  {
+    "id": "food:H5 Mess",
+    "name": "H5 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9096492,
+    "lat": 19.1350073
+  },
+  {
+    "id": "food:H6 Mess",
+    "name": "H6 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9074058,
+    "lat": 19.135509
+  },
+  {
+    "id": "food:H7/8/21 Mess",
+    "name": "H7/8/21 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9111484,
+    "lat": 19.133352
+  },
+  {
+    "id": "food:H9 Mess",
+    "name": "H9 Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9085111,
+    "lat": 19.1356557
+  },
+  {
+    "id": "food:Hostel-9 Canteen",
+    "name": "Hostel-9 Canteen",
+    "short": "",
+    "category": "restaurant",
+    "lng": 72.9084012,
+    "lat": 19.135783
+  },
+  {
+    "id": "food:ICICI Bank",
+    "name": "ICICI Bank",
+    "short": "",
+    "category": "bank",
+    "lng": 72.9148802,
+    "lat": 19.1298543
+  },
+  {
+    "id": "food:Jalvihar Dining Hall",
+    "name": "Jalvihar Dining Hall",
+    "short": "",
+    "category": "food_court",
+    "lng": 72.914141,
+    "lat": 19.1292922
+  },
+  {
+    "id": "food:Juice Centre (H14)",
+    "name": "Juice Centre (H14)",
+    "short": "",
+    "category": "juice_bar",
+    "lng": 72.9060131,
+    "lat": 19.134705
+  },
+  {
+    "id": "food:Juice Centre (H3)",
+    "name": "Juice Centre (H3)",
+    "short": "",
+    "category": "juice_bar",
+    "lng": 72.9114356,
+    "lat": 19.1360885
+  },
+  {
+    "id": "food:LHC Food Court",
+    "name": "LHC Food Court",
+    "short": "",
+    "category": "food_court",
+    "lng": 72.9167123,
+    "lat": 19.1307403
+  },
+  {
+    "id": "food:Padmavihar Dining Hall",
+    "name": "Padmavihar Dining Hall",
+    "short": "",
+    "category": "food_court",
+    "lng": 72.9142941,
+    "lat": 19.1297573
+  },
+  {
+    "id": "food:Quantum Cafe",
+    "name": "Quantum Cafe",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.9184783,
+    "lat": 19.1328305
+  },
+  {
+    "id": "food:Shakti Aahar Lunch Home",
+    "name": "Shakti Aahar Lunch Home",
+    "short": "",
+    "category": "fast_food",
+    "lng": 72.9194298,
+    "lat": 19.1291874
+  },
+  {
+    "id": "food:Shiru Cafe",
+    "name": "Shiru Cafe",
+    "short": "",
+    "category": "cafe",
+    "lng": 72.91714,
+    "lat": 19.13084
+  },
+  {
+    "id": "food:Staff Canteen",
+    "name": "Staff Canteen",
+    "short": "",
+    "category": "canteen",
+    "lng": 72.9148967,
+    "lat": 19.1331872
+  },
+  {
+    "id": "food:State Bank of India",
+    "name": "State Bank of India",
+    "short": "",
+    "category": "bank",
+    "lng": 72.914117,
+    "lat": 19.135323
+  },
+  {
+    "id": "food:Tansa Mess",
+    "name": "Tansa Mess",
+    "short": "",
+    "category": "mess",
+    "lng": 72.9100662,
+    "lat": 19.1356668
+  },
+  {
+    "id": "food:Tea and Dosa Shop (Market Gate)",
+    "name": "Tea and Dosa Shop (Market Gate)",
+    "short": "",
+    "category": "fast_food",
+    "lng": 72.9193645,
+    "lat": 19.1291834
+  }
+]

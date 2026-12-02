@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { api } from "../api.js";
+import MapLocationFields from "../MapLocationFields.jsx";
 import {
   Badge, Card, Field, Loading, Modal, Page, Pager, Table,
   confirmAction, fmtDate, fromLocalInput, toLocalInput, useAction, useLoad,
@@ -144,8 +145,7 @@ function EventForm({ event, onClose, onSaved }) {
         <Field label="Booking closes" hint="Blank = when the event starts"><input type="datetime-local" value={form.bookingCloseTime} onChange={set("bookingCloseTime")} /></Field>
         <Field label="Capacity" hint={event ? "Can't go below seats already booked." : undefined}><input type="number" min="1" value={form.capacity} onChange={set("capacity")} required /></Field>
         <Field label="Booking radius (metres)" hint="Students must be this close to the venue to book."><input type="number" min="0" value={form.geofenceRadius} onChange={set("geofenceRadius")} /></Field>
-        <Field label="Latitude"><input type="number" step="any" value={form.lat} onChange={set("lat")} required /></Field>
-        <Field label="Longitude"><input type="number" step="any" value={form.lng} onChange={set("lng")} required /></Field>
+        <MapLocationFields value={form} setValue={setForm} venueField="venue" />
         <Field label="Image URL" full hint="HTTPS image (Cloudinary). Leave blank for the default artwork.">
           <input type="url" value={form.imageUrl} onChange={set("imageUrl")} placeholder="https://res.cloudinary.com/…" />
         </Field>

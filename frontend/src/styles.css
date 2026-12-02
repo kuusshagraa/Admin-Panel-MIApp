@@ -114,6 +114,23 @@ input:focus, select:focus, textarea:focus, .btn:focus-visible { outline: 2px sol
 .field-full { grid-column: 1 / -1; }
 .field-label { font-weight: 600; font-size: 12px; }
 .field-hint { color: var(--muted); font-size: 12px; }
+.place-search-input { position: relative; }
+.place-search-input > svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 19px; height: 19px; fill: none; stroke: var(--muted); stroke-width: 1.8; pointer-events: none; }
+.place-search-input > input { padding: 12px 44px 12px 40px; }
+.place-search-clear { position: absolute; top: 50%; right: 4px; transform: translateY(-50%); width: 36px; height: 36px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: 24px; cursor: pointer; }
+.place-search-clear:hover { background: var(--line); }
+.place-search-panel { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); box-shadow: 0 8px 24px rgb(0 0 0 / .08); overflow: hidden; }
+.place-search-caption { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+.place-search-panel ul { list-style: none; padding: 4px; margin: 0; max-height: min(320px, 40vh); overflow-y: auto; overscroll-behavior: contain; }
+.place-search-option { display: flex; gap: 10px; align-items: center; width: 100%; padding: 12px 10px; border: 0; border-radius: 6px; background: transparent; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.place-search-option:hover, .place-search-option[aria-selected="true"] { background: color-mix(in srgb, var(--accent) 12%, var(--panel)); }
+.place-search-option > span:nth-child(2) { min-width: 0; overflow-wrap: anywhere; }
+.place-search-option strong { display: block; font-weight: 600; }
+.place-search-option small { display: block; color: var(--muted); margin-top: 3px; }
+.place-search-pin { color: var(--muted); font-size: 20px; flex: none; }
+.place-search-selected { margin-left: auto; font-size: 11px; color: var(--accent); }
+.place-search-status { display: flex; gap: 8px; justify-content: space-between; align-items: center; flex-wrap: wrap; font-size: 12px; margin-top: 4px; }
+.place-search-empty { padding: 16px 12px; color: var(--muted); }
 .check { display: flex; gap: 8px; align-items: center; }
 .form-actions { display: flex; gap: 8px; justify-content: flex-end; grid-column: 1 / -1; }
 
