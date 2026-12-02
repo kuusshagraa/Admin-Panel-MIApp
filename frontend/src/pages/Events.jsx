@@ -6,7 +6,7 @@ import {
   confirmAction, fmtDate, fromLocalInput, toLocalInput, useAction, useLoad,
 } from "../ui.jsx";
 
-const CATEGORIES = ["music", "comedy", "dance", "art", "talk", "other"];
+const CATEGORIES = ["music", "concert", "comedy", "dance", "art", "talk", "other"];
 const STATUSES = ["upcoming", "booking_open", "booking_closed", "housefull", "completed"];
 // IIT Bombay campus centre, used as the default pin for new events.
 const CAMPUS = { lat: 19.1334, lng: 72.9133 };
