@@ -189,24 +189,72 @@ function LiveModal({ event, onClose }) {
   );
 }
 
+// What happened to a nearby send, in plain words.
+export function describeNearbyResult(status) {
+  if (!status) return null;
+  const r = status.result || {};
+  switch (status.state) {
+    case "completed":
+      if (r.sent > 0) {
+        return { tone: "good", text: `Sent to ${r.sent} student${r.sent === 1 ? "" : "s"} near the venue.${r.failed ? ` ${r.failed} could not be reached.` : ""}` };
+      }
+      if (!r.candidates) {
+        return { tone: "warn", text: `Nobody was notified: no student has shared their location within ${r.radiusMeters ?? "the"} m of this venue in the last ${r.maxAgeMinutes ?? 30} minutes. Students only appear here while they are on campus with the app, signed in and location allowed.` };
+      }
+      if (!r.eligible) {
+        return { tone: "warn", text: `Nobody was notified: ${r.candidates} student${r.candidates === 1 ? " was" : "s were"} near the venue earlier, but not in the last ${r.maxAgeMinutes ?? 30} minutes.` };
+      }
+      if (!r.withToken) {
+        return { tone: "warn", text: `Nobody was notified: the ${r.eligible} student${r.eligible === 1 ? "" : "s"} nearby have not allowed notifications.` };
+      }
+      return { tone: "error", text: `Sending failed for all ${r.withToken} student${r.withToken === 1 ? "" : "s"} nearby. Try again shortly.` };
+    case "failed":
+      return { tone: "error", text: `Sending failed: ${status.failedReason || "unknown error"}.` };
+    case "unknown":
+      return { tone: "warn", text: "No result available for this send." };
+    default:
+      return { tone: "info", text: "Sending… finding students near the venue." };
+  }
+}
+
 function NotifyNearby({ event, onClose }) {
   const [form, setForm] = useState({ title: event.name, body: `${event.name} is starting soon at ${event.venue}.`, radiusMeters: 500 });
   const [busy, run] = useAction();
+  const [status, setStatus] = useState(null);
   const send = async (e) => {
     e.preventDefault();
-    const ok = await run(() => api.post("coordinator/notify/nearby", { eventId: event._id, ...form, radiusMeters: Number(form.radiusMeters) }), "Notification queued for students nearby");
-    if (ok) onClose();
+    const res = await run(() => api.post("coordinator/notify/nearby", { eventId: event._id, ...form, radiusMeters: Number(form.radiusMeters) }));
+    const jobId = res?.data?.jobId;
+    if (!jobId) return;
+    setStatus({ state: "waiting" });
+    // The send runs in the background: check its result for up to 30 s.
+    for (let i = 0; i < 20; i++) {
+      await new Promise((r) => setTimeout(r, 1500));
+      try {
+        const next = await api.get(`coordinator/notify/nearby/${jobId}`);
+        setStatus(next);
+        if (["completed", "failed", "unknown"].includes(next?.state)) return;
+      } catch {
+        /* keep waiting */
+      }
+    }
+    setStatus({ state: "slow" });
   };
+  const outcome = status?.state === "slow"
+    ? { tone: "info", text: "Still sending. It continues in the background; check again later." }
+    : describeNearbyResult(status);
+  const sending = status && !["completed", "failed", "unknown", "slow"].includes(status.state);
   return (
     <Modal title="Notify students near this event" onClose={onClose}>
       <form className="stack" onSubmit={send}>
         <Field label="Title"><input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} required maxLength={80} /></Field>
         <Field label="Message"><textarea value={form.body} onChange={(e) => setForm({ ...form, body: e.target.value })} required maxLength={240} /></Field>
         <Field label="Radius (metres)"><input type="number" min="50" value={form.radiusMeters} onChange={(e) => setForm({ ...form, radiusMeters: e.target.value })} /></Field>
-        <p className="muted small">Goes only to students who allowed notifications and whose last location is inside the radius.</p>
+        <p className="muted small">Goes only to students who allowed notifications and whose location in the last 30 minutes is inside the radius.</p>
+        {outcome && <div className={`notice ${outcome.tone === "warn" ? "" : `notice-${outcome.tone}`}`} role="status" aria-live="polite">{outcome.text}</div>}
         <div className="form-actions">
-          <button type="button" className="btn" onClick={onClose}>Cancel</button>
-          <button className="btn btn-primary" disabled={busy}>Send</button>
+          <button type="button" className="btn" onClick={onClose}>{status ? "Close" : "Cancel"}</button>
+          <button className="btn btn-primary" disabled={busy || sending}>{status ? "Send again" : "Send"}</button>
         </div>
       </form>
     </Modal>
