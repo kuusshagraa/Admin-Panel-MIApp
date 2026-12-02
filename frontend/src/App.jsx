@@ -13,7 +13,7 @@ import Installations from "./pages/Installations.jsx";
 import Announcements from "./pages/Announcements.jsx";
 import Notifications from "./pages/Notifications.jsx";
 import PassTemplate from "./pages/PassTemplate.jsx";
-import PassRegistrations from "./pages/PassRegistrations.jsx";
+import PassUpload from "./pages/PassUpload.jsx";
 import IssuedPasses from "./pages/IssuedPasses.jsx";
 import Clubs from "./pages/Clubs.jsx";
 import Moderation from "./pages/Moderation.jsx";
@@ -38,12 +38,12 @@ const NAV = [
   ] },
   { group: "Day passes", items: [
     { to: "/passes/day/template", label: "Day pass template", element: <PassTemplate key="day" passType="day" /> },
-    { to: "/passes/day/registrations", label: "Registrations & invites", element: <PassRegistrations key="day" passType="day" /> },
+    { to: "/passes/day/upload", label: "Upload day passes (CSV)", element: <PassUpload key="day" passType="day" /> },
     { to: "/passes/day/issued", label: "Issued day passes", element: <IssuedPasses key="day" passType="day" /> },
   ] },
   { group: "Accommodation passes", items: [
     { to: "/passes/accommodation/template", label: "Accommodation pass template", element: <PassTemplate key="stay" passType="accommodation" /> },
-    { to: "/passes/accommodation/registrations", label: "Bookings & emails", element: <PassRegistrations key="stay" passType="accommodation" /> },
+    { to: "/passes/accommodation/upload", label: "Upload accommodation passes (CSV)", element: <PassUpload key="stay" passType="accommodation" /> },
     { to: "/passes/accommodation/issued", label: "Issued accommodation passes", element: <IssuedPasses key="stay" passType="accommodation" /> },
   ] },
   { group: "Community", items: [
@@ -118,7 +118,10 @@ export default function App() {
           ))}
           {/* Links from before passes were split by type. */}
           <Route path="/passes/template" element={<Navigate to="/passes/day/template" replace />} />
-          <Route path="/passes/registrations" element={<Navigate to="/passes/day/registrations" replace />} />
+          {/* The old Aadhaar registration pages now go to the CSV upload. */}
+          <Route path="/passes/registrations" element={<Navigate to="/passes/day/upload" replace />} />
+          <Route path="/passes/day/registrations" element={<Navigate to="/passes/day/upload" replace />} />
+          <Route path="/passes/accommodation/registrations" element={<Navigate to="/passes/accommodation/upload" replace />} />
           <Route path="/passes/issued" element={<Navigate to="/passes/day/issued" replace />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

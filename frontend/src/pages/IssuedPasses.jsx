@@ -48,7 +48,7 @@ export default function IssuedPasses({ passType = "day" }) {
       <Loading state={list}>
         <Table
           rows={data?.rows}
-          empty="No passes yet. Passes are created when verified registrations sync."
+          empty="No passes yet. Upload a CSV to issue passes; one shows here once its MI number matches an app account."
           columns={[
             { label: "Attendee", render: (p) => (
               <div className="row">
