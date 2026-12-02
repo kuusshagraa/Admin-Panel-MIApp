@@ -4,11 +4,10 @@ One place to run every part of the Mood Indigo app: events, bookings, passes, co
 
 ```
 admin-panel/
-  backend/    Node gateway: sign-in, session cookie, forwards admin calls to the app backend
   frontend/   React (Vite) panel UI
 ```
 
-The panel has no database of its own. It drives the existing app backend (`app_backend`) through that backend's admin API, so everything you change here reaches the app immediately.
+The panel has no backend or database of its own. The app backend (`app_backend`) serves it and handles its sign-in (`app_backend/src/admin_panel`), and every action goes through that backend's admin API, so everything you change here reaches the app immediately.
 
 ### Selecting a location from the campus map
 
@@ -87,36 +86,41 @@ The app only shows HTTPS artwork, so the app backend needs `CLOUDINARY_CLOUD_NAM
 Requires Node 20 or later.
 
 ```powershell
-cd admin-panel\backend
-npm install
-copy .env.example .env   # then set APP_BACKEND_URL
-cd ..\frontend
+cd admin-panelrontend
 npm install
 ```
 
-**Development** (two terminals):
+**Development**: run the app backend (`app_backend`, port 5000) with `ADMIN_PANEL_COOKIE_SECURE=false` in its environment, then:
 
 ```powershell
-cd admin-panel\backend; $env:COOKIE_SECURE="false"; npm run dev
+cd admin-panelrontend; npm run dev
 ```
+
+Open http://localhost:5174/admin-panel/. The Vite dev server forwards `/admin-panel/api` to the app backend (set `APP_BACKEND_URL` to use another one).
+
+**Production**: build the panel and give the build to the app backend, which serves it at `/admin-panel` (for example https://appbackend26.moodi.org/admin-panel/).
 
 ```powershell
-cd admin-panel\frontend; npm run dev
+cd admin-panelrontend; npm run build
 ```
 
-Open http://localhost:5174. The Vite dev server forwards `/api` to the gateway on port 4100.
+Copy `frontend/dist` to `app_backend/admin-panel-dist`, or set `ADMIN_PANEL_DIST` on the app backend to wherever the build is. Restart the backend after changing the setting; a new build is picked up without a restart.
 
-**Production**: build the frontend, then run only the gateway. It serves the built panel and the API from one origin.
+To host the website somewhere else on the same site instead (for example another `*.moodi.org` address), build it with the backend's address and the root path, and make sure that address is in the backend's `CORS_ORIGINS`:
 
 ```powershell
-cd admin-panel\frontend; npm run build
+cd admin-panelrontend; $env:VITE_BASE="/"; $env:VITE_ADMIN_API_URL="https://appbackend26.moodi.org/admin-panel/api"; npm run build
 ```
 
-```powershell
-cd admin-panel\backend; npm start
-```
+App backend settings for the panel (all optional):
 
-Put it behind HTTPS (nginx or a load balancer) and keep `COOKIE_SECURE=true`.
+| Setting | Default | Meaning |
+|---|---|---|
+| `ADMIN_PANEL_DIST` | `admin-panel-dist` in the backend folder | Built panel to serve at `/admin-panel` |
+| `ADMIN_PANEL_COOKIE_SECURE` | `true` | Set `false` only for local http://localhost |
+| `ADMIN_PANEL_SESSION_TTL_MINUTES` | `480` | How long a sign-in lasts (the admin token's lifetime) |
+
+`/admin` on the backend is a separate, older built-in page (`app_backend/public/admin`) and is not this panel.
 
 ### Sign-in
 
@@ -124,18 +128,18 @@ Use the app backend's admin account (`ADMIN_USERNAME` / `ADMIN_PASSWORD` in the 
 
 ## Security
 
-- The app backend's admin token stays in the gateway's memory. The browser only gets an opaque `HttpOnly`, `SameSite=Strict` session cookie, plus a CSRF token required on every write.
-- The gateway only forwards admin endpoints on an allowlist (`backend/src/allowlist.js`). Student routes and the internal waitlist hook are refused.
-- Sessions end after 8 hours (the admin token's lifetime) or when the gateway restarts.
+- The admin token stays on the backend, in Redis. The browser only gets an opaque `HttpOnly`, `SameSite=Strict` session cookie, plus a CSRF token required on every write.
+- Only admin endpoints on an allowlist are reachable from the panel (`app_backend/src/admin_panel/allowlist.js`). Student routes and the internal waitlist hook are refused.
+- Sessions end after 8 hours (the admin token's lifetime) or on sign-out, and survive backend restarts.
 - Pages are served with a strict Content Security Policy and can't be framed.
 
 ## Tests
 
 ```powershell
-cd admin-panel\backend; npm test
+cd app_backend; node --test --experimental-test-module-mocks test/admin_panel.test.js
 ```
 
-The gateway tests cover sign-in, the token never reaching the browser, CSRF, the allowlist, expired sessions and multipart pass-template uploads.
+They cover sign-in, the token never reaching the browser, CSRF, the allowlist, expired sessions, multipart pass-template uploads and serving the site.
 
 ## App backend endpoints added for the panel
 
