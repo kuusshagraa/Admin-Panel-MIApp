@@ -6,6 +6,8 @@ import {
   confirmAction, fmtDate, fromLocalInput, toLocalInput, useAction, useLoad,
 } from "../ui.jsx";
 
+// Fallback only: the backend sends its own category list with every page of
+// events, so a category added there shows up here without rebuilding the panel.
 const CATEGORIES = ["music", "concert", "comedy", "dance", "art", "talk", "other"];
 const STATUSES = ["upcoming", "booking_open", "booking_closed", "housefull", "completed"];
 // IIT Bombay campus centre, used as the default pin for new events.
@@ -50,6 +52,7 @@ export default function Events() {
   const [liveFor, setLiveFor] = useState(null);
   const [notifyFor, setNotifyFor] = useState(null);
   const [busy, run] = useAction();
+  const categories = list.data?.categories?.length ? list.data.categories : CATEGORIES;
 
   const remove = async (event) => {
     const booked = event.bookingCount ? ` It has ${event.bookingCount} booking(s), which will be cancelled.` : "";
@@ -72,7 +75,7 @@ export default function Events() {
         </select>
         <select value={filters.category} onChange={(e) => setFilters({ ...filters, category: e.target.value, page: 1 })}>
           <option value="">All categories</option>
-          {CATEGORIES.map((c) => <option key={c}>{c}</option>)}
+          {categories.map((c) => <option key={c}>{c}</option>)}
         </select>
       </div>
 
@@ -101,14 +104,14 @@ export default function Events() {
         <Pager page={list.data?.page} totalPages={list.data?.totalPages} onChange={(page) => setFilters({ ...filters, page })} />
       </Loading>
 
-      {editing && <EventForm event={editing.event} onClose={() => setEditing(null)} onSaved={() => { setEditing(null); list.reload(); }} />}
+      {editing && <EventForm event={editing.event} categories={categories} onClose={() => setEditing(null)} onSaved={() => { setEditing(null); list.reload(); }} />}
       {liveFor && <LiveModal event={liveFor} onClose={() => setLiveFor(null)} />}
       {notifyFor && <NotifyNearby event={notifyFor} onClose={() => setNotifyFor(null)} />}
     </Page>
   );
 }
 
-function EventForm({ event, onClose, onSaved }) {
+function EventForm({ event, categories = CATEGORIES, onClose, onSaved }) {
   const [form, setForm] = useState(() => (event ? fromEvent(event) : blank()));
   const [busy, run] = useAction();
   const set = (key) => (e) => setForm({ ...form, [key]: e.target.type === "checkbox" ? e.target.checked : e.target.value });
@@ -132,7 +135,7 @@ function EventForm({ event, onClose, onSaved }) {
           <textarea value={form.description} onChange={set("description")} />
         </Field>
         <Field label="Category">
-          <select value={form.category} onChange={set("category")}>{CATEGORIES.map((c) => <option key={c}>{c}</option>)}</select>
+          <select value={form.category} onChange={set("category")}>{categories.map((c) => <option key={c}>{c}</option>)}</select>
         </Field>
         {event && (
           <Field label="Status">
