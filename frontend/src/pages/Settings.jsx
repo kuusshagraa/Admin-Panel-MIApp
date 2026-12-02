@@ -22,7 +22,13 @@ const LABELS = {
   "points.prThreshold": "Points needed to become a PR candidate",
   "points.spinWheelWeights": "Spin-wheel odds (8 weights, wheel order)",
   "points.spinWheelDailyLimit": "One spin per day",
+  "passes.releaseAt": "Pass release date and time (IST)",
 };
+
+// Release time is typed and shown in IST, saved as a UTC timestamp.
+const IST_MS = 330 * 60 * 1000;
+const toIstInput = (iso) => (iso ? new Date(new Date(iso).getTime() + IST_MS).toISOString().slice(0, 16) : "");
+const fromIstInput = (text) => (text ? new Date(`${text}:00+05:30`).toISOString() : null);
 
 const getIn = (obj, path) => path.reduce((o, k) => o?.[k], obj);
 const setIn = (obj, path, value) => {
@@ -46,6 +52,24 @@ function Editor({ group, value, defaults, path = [], onChange }) {
   const label = LABELS[id] || path.join(" › ").replace(/([a-z])([A-Z])/g, "$1 $2");
   const changed = JSON.stringify(value) !== JSON.stringify(defaults);
   const tag = changed ? <span className="badge badge-warn" title={`Default: ${JSON.stringify(defaults)}`}>changed</span> : null;
+
+  if (id === "passes.releaseAt") {
+    return (
+      <label className="field">
+        <span className="field-label">{label} {tag}</span>
+        <div className="row">
+          <input type="datetime-local" value={toIstInput(value)} onChange={(e) => onChange(path, fromIstInput(e.target.value))} style={{ maxWidth: 260 }} />
+          <span className="muted small">IST</span>
+          {value && <button type="button" className="btn btn-small" onClick={() => onChange(path, null)}>Clear</button>}
+        </div>
+        <span className="field-hint">
+          {!value ? "No release date: passes show as soon as they are issued."
+            : new Date(value) <= new Date() ? "Released: attendees can see their passes."
+            : "Until then the app shows “No passes have been released yet.”"}
+        </span>
+      </label>
+    );
+  }
 
   if (typeof value === "boolean") {
     return (
