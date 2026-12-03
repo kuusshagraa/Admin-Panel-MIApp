@@ -35,6 +35,94 @@ function PassPreview({ artwork, sample = true, kind }) {
   );
 }
 
+const DEFAULT_LAYOUT = { photoSize: 58, photoAlign: "center", qrSize: 66, qrAlign: "center", qrFirst: false };
+const ALIGNS = ["left", "center", "right"];
+const clampNum = (v, lo, hi, fallback) => {
+  const n = Number(v);
+  return Number.isFinite(n) ? Math.min(hi, Math.max(lo, Math.round(n))) : fallback;
+};
+
+// A to-scale sketch of the vertical pass in the app: header, photo, name,
+// tear line, QR, footer. Sizes are % of the pass width, as the app uses them.
+function LayoutSketch({ layout, kind }) {
+  const justify = { left: "flex-start", center: "center", right: "flex-end" };
+  const photo = (
+    <div key="photo" style={{ display: "flex", justifyContent: justify[layout.photoAlign], padding: "0 6%" }}>
+      <div style={{ width: `${layout.photoSize}%`, aspectRatio: "4 / 5", background: "#c9c4b8", borderRadius: 8, display: "grid", placeItems: "center", fontSize: 11, color: "#555" }}>PHOTO</div>
+    </div>
+  );
+  const qr = (
+    <div key="qr" style={{ display: "flex", justifyContent: justify[layout.qrAlign], padding: "0 6%" }}>
+      <div style={{ width: `${layout.qrSize}%`, aspectRatio: "1", background: "#fff", border: "2px solid #111", borderRadius: 6, display: "grid", placeItems: "center", fontSize: 11, color: "#111" }}>QR</div>
+    </div>
+  );
+  const name = <div key="name" style={{ textAlign: "center", fontSize: 12, fontWeight: 600, color: "#eee" }}>Aarav Sharma · MI-SAMPLE-0001</div>;
+  const tear = <div key="tear" style={{ borderTop: "2px dashed #777", margin: "0 6%" }} />;
+  const body = layout.qrFirst ? [qr, tear, photo, name] : [photo, name, tear, qr];
+  return (
+    <div style={{ width: 220, background: "#1d1d1b", borderRadius: 14, overflow: "hidden", display: "flex", flexDirection: "column", gap: 10, paddingBottom: 10 }}>
+      <div style={{ background: "#c6f432", padding: "8px 10px", textAlign: "center", fontWeight: 800, fontSize: kind.key === "accommodation" ? 18 : 13, color: "#111" }}>
+        {kind.key === "accommodation" ? "ACCOMMODATION" : "MOOD INDIGO"}
+      </div>
+      {body}
+    </div>
+  );
+}
+
+function PassLayout({ passType, kind }) {
+  const config = useLoad(() => api.get("app-config/admin"));
+  const [draft, setDraft] = useState(null);
+  const [busy, run] = useAction();
+  const passes = config.data?.config?.passes || {};
+  const saved = { ...DEFAULT_LAYOUT, ...(passes.layout?.[passType] || {}) };
+  const layout = draft || saved;
+  const set = (key, value) => setDraft({ ...layout, [key]: value });
+
+  const save = async () => {
+    const clean = {
+      photoSize: clampNum(layout.photoSize, 30, 90, DEFAULT_LAYOUT.photoSize),
+      photoAlign: ALIGNS.includes(layout.photoAlign) ? layout.photoAlign : "center",
+      qrSize: clampNum(layout.qrSize, 40, 90, DEFAULT_LAYOUT.qrSize),
+      qrAlign: ALIGNS.includes(layout.qrAlign) ? layout.qrAlign : "center",
+      qrFirst: Boolean(layout.qrFirst),
+    };
+    const value = { ...passes, layout: { ...(passes.layout || {}), [passType]: clean } };
+    const ok = await run(() => api.put("app-config/passes", { value }), `${kind.name}: photo and QR layout saved, live in the app now`);
+    if (ok) { setDraft(null); config.reload(); }
+  };
+
+  return (
+    <Card title="Photo and QR layout" actions={<button className="btn btn-primary" disabled={busy || !draft} onClick={save}>{busy ? "Saving…" : "Save layout"}</button>}>
+      <Loading state={config}>
+        <div className="pass-preview-wrap">
+          <LayoutSketch layout={layout} kind={kind} />
+          <div className="stack">
+            <label className="stack">
+              <span>Photo size: <strong>{layout.photoSize}%</strong> of the pass width</span>
+              <input type="range" min="30" max="90" value={layout.photoSize} onChange={(e) => set("photoSize", Number(e.target.value))} />
+            </label>
+            <label className="stack">
+              <span>Photo position</span>
+              <select value={layout.photoAlign} onChange={(e) => set("photoAlign", e.target.value)}>{ALIGNS.map((a) => <option key={a}>{a}</option>)}</select>
+            </label>
+            <label className="stack">
+              <span>QR size: <strong>{layout.qrSize}%</strong> of the pass width</span>
+              <input type="range" min="40" max="90" value={layout.qrSize} onChange={(e) => set("qrSize", Number(e.target.value))} />
+            </label>
+            <label className="stack">
+              <span>QR position</span>
+              <select value={layout.qrAlign} onChange={(e) => set("qrAlign", e.target.value)}>{ALIGNS.map((a) => <option key={a}>{a}</option>)}</select>
+            </label>
+            <label className="row"><input type="checkbox" checked={layout.qrFirst} onChange={(e) => set("qrFirst", e.target.checked)} /> QR at the top, photo below</label>
+            <span className="muted small">Keep the QR at 55% or more so gate scanners read it quickly. Attendees see the change next time they open their pass.</span>
+            {draft && <button className="btn" onClick={() => setDraft(null)}>Discard changes</button>}
+          </div>
+        </div>
+      </Loading>
+    </Card>
+  );
+}
+
 const readDimensions = (file) =>
   new Promise((resolve, reject) => {
     const url = URL.createObjectURL(file);
@@ -148,6 +236,7 @@ export default function PassTemplate({ passType = "day" }) {
           )}
         </Card>
       </div>
+      <PassLayout key={passType} passType={passType} kind={kind} />
     </Page>
   );
 }

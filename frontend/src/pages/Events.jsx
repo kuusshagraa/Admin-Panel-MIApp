@@ -12,12 +12,14 @@ const CATEGORIES = ["music", "concert", "comedy", "dance", "art", "talk", "other
 const STATUSES = ["upcoming", "booking_open", "booking_closed", "housefull", "completed"];
 // IIT Bombay campus centre, used as the default pin for new events.
 const CAMPUS = { lat: 19.1334, lng: 72.9133 };
+const GUIDELINES_EXAMPLE = ["Reach the venue 15 minutes early", "Carry your college ID", "Entry from Gate 2"].join("\n");
 
 const blank = () => ({
   name: "", description: "", category: "music", venue: "",
   lat: String(CAMPUS.lat), lng: String(CAMPUS.lng),
   startTime: "", endTime: "", capacity: "100", geofenceRadius: "100",
   bookingOpenTime: "", bookingCloseTime: "", imageUrl: "", status: "booking_open",
+  guidelines: "", featured: false, popular: false,
 });
 
 const fromEvent = (e) => ({
@@ -27,6 +29,7 @@ const fromEvent = (e) => ({
   capacity: String(e.capacity ?? ""), geofenceRadius: String(e.geofenceRadius ?? ""),
   bookingOpenTime: toLocalInput(e.bookingOpenTime), bookingCloseTime: toLocalInput(e.bookingCloseTime),
   imageUrl: e.imageUrl || "", status: e.status || "upcoming",
+  guidelines: e.guidelines || "", featured: Boolean(e.featured), popular: Boolean(e.popular),
 });
 
 const toPayload = (f, editing) => ({
@@ -42,6 +45,9 @@ const toPayload = (f, editing) => ({
   bookingOpenTime: fromLocalInput(f.bookingOpenTime),
   bookingCloseTime: fromLocalInput(f.bookingCloseTime),
   imageUrl: f.imageUrl.trim() || (editing ? null : undefined),
+  guidelines: f.guidelines.trim(),
+  featured: f.featured,
+  popular: f.popular,
   ...(editing ? { status: f.status } : {}),
 });
 
@@ -87,6 +93,9 @@ export default function Events() {
             { label: "Event", render: (e) => (<div><strong>{e.name}</strong><div className="muted small">{e.venue} · {e.category}</div></div>) },
             { label: "Starts", render: (e) => fmtDate(e.startTime) },
             { label: "Status", render: (e) => <Badge value={e.status} /> },
+            { label: "Home", render: (e) => (e.featured || e.popular)
+              ? <div className="row">{e.featured && <Badge value="carousel" tone="good" />}{e.popular && <Badge value="popular" tone="good" />}</div>
+              : <span className="muted small">—</span> },
             { label: "Seats", render: (e) => `${e.remaining ?? "—"} / ${e.capacity}` },
             { label: "Booked", key: "bookingCount" },
             { label: "Waitlist", key: "waitlistCount" },
@@ -133,6 +142,15 @@ function EventForm({ event, categories = CATEGORIES, onClose, onSaved }) {
         <Field label="Venue"><input value={form.venue} onChange={set("venue")} required /></Field>
         <Field label="Description" full hint="Shown on the event page. App Review rejects empty or test text.">
           <textarea value={form.description} onChange={set("description")} />
+        </Field>
+        <Field label="Ticket guidelines" full hint="Shown on the booked ticket, under the event name and above the QR code. One guideline per line.">
+          <textarea value={form.guidelines} onChange={set("guidelines")} rows={4} maxLength={2000} placeholder={GUIDELINES_EXAMPLE} />
+        </Field>
+        <Field label="Home screen" full hint="Carousel = the big swipeable cards at the top of Home. Popular = the Popular events row. Events for you shows a random mix of all events.">
+          <div className="row">
+            <label className="row"><input type="checkbox" checked={form.featured} onChange={set("featured")} /> Show in the top carousel</label>
+            <label className="row"><input type="checkbox" checked={form.popular} onChange={set("popular")} /> Show in Popular events</label>
+          </div>
         </Field>
         <Field label="Category">
           <select value={form.category} onChange={set("category")}>{categories.map((c) => <option key={c}>{c}</option>)}</select>
